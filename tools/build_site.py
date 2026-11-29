@@ -79,7 +79,24 @@ AUTHORS = {
                     "Sleep Through Perimenopause", "The HRT Decision Workbook", "Perimenopause Mood & Rage Workbook",
                     "The Complete Perimenopause Workbook"],
     },
+    # Línea infantil (R-36). Retrato ilustrado en el estilo de la marca, nunca foto realista (docs/marcas/amelia-larkin.md).
+    # El primer libro pasa a "books" cuando tenga ASIN (R-25: solo se enlaza lo que se puede comprar).
+    "amelia-larkin": {
+        "name": "Amelia Larkin", "short": "Amelia", "season": "Stories for girls & grown-ups", "panel": "p-sky", "accent": "#16807f",
+        "emblem": "sunflower.webp", "ew": 360, "eh": 360, "portrait_alt": "Illustrated portrait of Amelia Larkin",
+        "tagline": "Short stories for girls aged 8 to 10, with something to do together.",
+        "seo_title": "Amelia Larkin | Inspiring Stories for Girls with Mother-Daughter Activities",
+        "seo_desc": "Short, full-color stories for girls aged 8 to 10 about everyday brave moments, each one followed by a Together "
+                    "activity for a girl and her mom, grandma or any grown-up she trusts.",
+        "bio": "Amelia Larkin writes short stories for girls and the grown-ups who love them. Every story ends the same way: with something "
+               "to do together. Everyday moments girls aged 8 to 10 know, full-color illustrations, and a page for each of you. "
+               "No lectures and no morals at the end.",
+        "books": [],
+        "planned": ["Inspiring Stories for Girls (ages 8 to 10)", "Inspiring Stories for Boys", "Friendship Stories for Girls",
+                    "A Mother-Daughter Guided Journal", "Confidence Stories for Tween Girls (ages 10 to 12)"],
+    },
 }
+NUMBERS = {4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
 ORDER = list(AUTHORS)
 e = html.escape
 
@@ -205,6 +222,16 @@ def article_jsonld(a, d, dates):
     if a["slug"] in dates:
         data["datePublished"], data["dateModified"] = dates[a["slug"]]
     # Escaping "<" keeps any "</script>" in the text from closing the tag
+    return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+
+
+def author_jsonld(k, d):
+    """ProfilePage + Person: name, page, the same bio as the page and nothing else (no credentials, no photo claims; R-09)."""
+    url = f"{SITE}/authors/{k}.html"
+    data = {"@context": "https://schema.org", "@type": "ProfilePage", "@id": url,
+            "mainEntity": {"@type": "Person", "name": d["name"], "url": url, "description": d["bio"],
+                           "knowsAbout": d["season"]},
+            "publisher": {"@type": "Organization", "name": "Bloom Editorial", "url": f"{SITE}/"}}
     return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
 
 
@@ -429,11 +456,12 @@ def build():
 
     # journal index
     pills = '<button type="button" class="jpill" aria-pressed="true" data-filter="all">All</button>' + "".join(
-        f'<button type="button" class="jpill" aria-pressed="false" data-filter="{k}">{e(d["short"])}</button>' for k, d in AUTHORS.items())
+        f'<button type="button" class="jpill" aria-pressed="false" data-filter="{k}">{e(d["short"])}</button>' for k, d in AUTHORS.items()
+        if any(x["author"] == k for x in mixed))
     body = f'''<section class="page-head"><div class="glow g1" aria-hidden="true"></div><div class="wrap">
   <p class="eyebrow">The Bloom Journal</p>
   <h1>Short reads for <em>hard seasons.</em></h1>
-  <p class="lede">Reflections, practices and notes from our four authors. Five minutes, a cup of tea, and something to carry into your day.</p>
+  <p class="lede">Reflections, practices and notes from our authors. Five minutes, a cup of tea, and something to carry into your day.</p>
   <div class="jpills" role="group" aria-label="Filter by author">{pills}</div>
 </div></section>
 <section class="sec sec-top0"><div class="wrap"><div class="jgrid jgrid-index">{card(mixed[0], big=True)}{"".join(card(x) for x in mixed[1:])}</div></div></section>'''
@@ -446,21 +474,26 @@ def build():
         planned = "".join(f"<li>{e(t)}</li>" for t in d["planned"])
         others = "".join(f'<a class="other" href="/authors/{o}.html"><img class="avatar" src="/img/authors/{o}-sq.webp" width="240" height="240" alt="" aria-hidden="true"><span><b>{e(AUTHORS[o]["name"])}</b>{e(AUTHORS[o]["season"])}</span></a>'
                          for o in ORDER if o != k)
+        empty = (f'<div class="side-book side-empty"><div><p class="eyebrow">The books</p><h3>Her first book is on the way</h3>'
+                 f'<p class="muted">{e(d["short"])} is finishing the books listed here. They will arrive in print first.</p></div></div>')
+        journal = (f'<section class="sec"><div class="wrap"><h2 class="h2">From {e(d["short"])}\'s journal</h2><div class="jgrid">{"".join(card(x) for x in mine)}</div></div></section>\n'
+                   if mine else "")
         body = f'''<section class="author-hero wrap">
-  <div class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="Portrait of {e(d["name"])}"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></div>
+  <div class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></div>
   <div class="author-intro"><p class="eyebrow">{e(d["season"])}</p><h1>{e(d["name"])}</h1><p class="article-dek">{e(d["tagline"])}</p><p class="muted">{e(d["bio"])}</p></div>
 </section>
-<section class="sec"><div class="wrap"><h2 class="h2">From {e(d["short"])}'s journal</h2><div class="jgrid">{"".join(card(x) for x in mine)}</div></div></section>
-<section class="sec sec-top0"><div class="wrap author-books">{books if books else '<div class="side-book side-empty"><div><p class="eyebrow">The books</p><h3>Her first books are on the way</h3><p class="muted">Clara is writing the journals listed here. They will arrive in print and Kindle.</p></div></div>'}
+{journal}<section class="sec{" sec-top0" if mine else ""}"><div class="wrap author-books">{books if books else empty}
   <div class="planned"><p class="eyebrow">In the works</p><ul>{planned}</ul></div></div></section>
 <section class="sec sec-top0"><div class="wrap"><h2 class="h2">The other authors</h2><div class="others">{others}</div></div></section>'''
-        (ROOT / "authors" / f"{k}.html").write_text(page(f'{d["name"]} | Bloom Editorial', d["tagline"], f"/authors/{k}.html", body), encoding="utf-8")
+        (ROOT / "authors" / f"{k}.html").write_text(page(d.get("seo_title") or f'{d["name"]} | Bloom Editorial', d.get("seo_desc") or d["tagline"],
+                                                         f"/authors/{k}.html", body, author_jsonld(k, d)), encoding="utf-8")
 
     # authors index
-    tiles = "".join(f'<a class="other other-big" href="/authors/{k}.html"><span class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="Portrait of {e(d["name"])}" loading="lazy"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></span><span><b>{e(d["name"])}</b>{e(d["tagline"])}</span></a>' for k, d in AUTHORS.items())
-    body = f'''<section class="page-head"><div class="wrap"><p class="eyebrow">Our authors</p><h1>Four authors, <em>four seasons.</em></h1><p class="lede">Each author writes for one hard season, and only that one.</p></div></section>
+    tiles = "".join(f'<a class="other other-big" href="/authors/{k}.html"><span class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}" loading="lazy"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></span><span><b>{e(d["name"])}</b>{e(d["tagline"])}</span></a>' for k, d in AUTHORS.items())
+    n = NUMBERS[len(AUTHORS)]
+    body = f'''<section class="page-head"><div class="wrap"><p class="eyebrow">Our authors</p><h1>{n} authors, <em>{n.lower()} seasons.</em></h1><p class="lede">Each author writes for one season of life, and only that one.</p></div></section>
 <section class="sec sec-top0"><div class="wrap"><div class="others others-big">{tiles}</div></div></section>'''
-    (ROOT / "authors.html").write_text(page("Our authors | Bloom Editorial", "Meet the four authors of Bloom Editorial.", "/authors.html", body), encoding="utf-8")
+    (ROOT / "authors.html").write_text(page("Our authors | Bloom Editorial", f"Meet the {n.lower()} authors of Bloom Editorial.", "/authors.html", body), encoding="utf-8")
 
     # home: shared nav + journal teaser
     home = (ROOT / "index.html").read_text(encoding="utf-8")

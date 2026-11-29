@@ -135,6 +135,7 @@ button { font: inherit; color: inherit; }
 .p-mint { background: linear-gradient(150deg, #e2f6ea 0%, #a9dfc4 100%); }
 .p-sand { background: linear-gradient(150deg, #fff0d6 0%, #fbcf9f 100%); }
 .p-lilac { background: linear-gradient(150deg, #efe8ff 0%, #c9b8f4 100%); }
+.p-sky { background: linear-gradient(150deg, #e0f6f4 0%, #9fdcd6 100%); }
 .season > .btn { margin: 18px 8px 0; justify-content: center; }
 .btn-dark { background: var(--ink); color: #fff; }
 .btn-soft { background: #fff; color: var(--ink); border-color: rgb(31 36 64 / .14); }
