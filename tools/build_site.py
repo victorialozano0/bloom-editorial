@@ -25,8 +25,10 @@ AUTHORS = {
     "hannah-grace": {
         "name": "Hannah Grace", "short": "Hannah", "season": "Faith & healing", "panel": "p-rose", "accent": "#c2577a",
         "emblem": "olive.webp", "ew": 360, "eh": 691,
-        "tagline": "Bible studies for women in hard seasons.",
-        "bio": "Scripture-based studies for women carrying something heavy: grief, anxiety, betrayal, the quiet ache of feeling unseen. Pastoral without being preachy. Built to be worked through with a pen, not just read.",
+        "tagline": "For the woman who loves God and is still carrying something heavy.",
+        "bio": "Hannah Grace writes for the woman who sings on Sunday and cries in the car on Monday. Grief, anxiety, betrayal, the quiet ache of feeling unseen: she does not rush past any of it, and she never hands you a verse like a bandage.",
+        "story": ["Her studies walk with one wound from beginning to end, the way Scripture does with Joseph in the pit, Nehemiah at the broken wall and the woman at the well with her water jar. You read the passage word for word, you see where it sits in the story, and then you pick up a pen. In her books, healing is something you work through, not something you skim.", "She makes room for lament. She knows forgiveness is not the same as going back. And none of it has to be done alone: every question is written so a small group can sit with it too."],
+        "knows": [["Scripture in its setting", "The full verse and its context, with the original Hebrew or Greek word only when a source confirms it. No verse pulled out of its story."], ["A path, not a pile of verses", "Each book follows one theme, week by week, from naming the hurt to walking out whole."], ["Practices with a name", "Lament, the Lie Audit, the Nehemiah wall map and a different prayer practice for each of 52 weeks. Never the same blank page twice."], ["Honest, never forced", "Room for sorrow and hard questions, with no pressure to feel better on schedule."]],
         "books": [{"title": "Healing Bible Study for Women", "cover": "healing-bible-study-for-women", "ch": 768,
                    "dek": "A 6-week, Scripture-based journey to restore your broken heart and renew your mind.",
                    "links": [("Paperback", "B0H17PD38W"), ("Kindle", "B0H18ZX2SX"), ("Hardcover", "B0HQDCMYZH")],
@@ -43,8 +45,10 @@ AUTHORS = {
     "maya-chen": {
         "name": "Maya Chen", "short": "Maya", "season": "Anxiety & nervous system", "panel": "p-mint", "accent": "#2c7d5b",
         "emblem": "tree.webp", "ew": 360, "eh": 361,
-        "tagline": "Somatic healing for a nervous system that learned to brace.",
-        "bio": "Short, guided vagus nerve and somatic practices, with the science explained in plain language. Books for the bedside table, made to be used on the hard days.",
+        "tagline": "Your body learned to brace. It can learn, gently, to soften.",
+        "bio": "Maya Chen writes for people who understand their anxiety in their head and still feel it in their chest, their jaw, their stomach at 3 a.m. They have tried the apps and the breathing videos. What they need is something the body can actually do.",
+        "story": ["Her books are short, guided practices for a nervous system stuck on alert, sorted by the moment you need them: under two minutes for a spike, five to ten for every day, fifteen or more when you have room to go deeper. Each one comes with clear steps, gentler options and who should skip it.", "And she tells you the truth about the science. Every practice carries an honest evidence label, from Strong to Limited, because you deserve to know what the research says before you trust your body to it."],
+        "knows": [["Evidence, labeled", "Strong, Moderate, Preliminary or Limited, printed on every practice. No vague \"science-backed\"."], ["The science in plain words", "The vagus nerve, the breath and polyvagal ideas explained without jargon and without overselling them."], ["Checked at the source", "Every study she names is checked against the original paper, with its author and year."], ["Everything on the page", "No apps, QR codes or videos required. Just the book and a few minutes."]],
         "books": [{"title": "Vagus Nerve Exercises for Anxiety", "cover": "vagus-nerve-exercises-for-anxiety", "ch": 768,
                    "dek": "A 10-minute daily reset with step-by-step practices you can actually do.",
                    "links": [("Paperback", "B0H19KD54V"), ("Kindle", "B0H19DC7YS"), ("Hardcover", "B0H19KSCRL")],
@@ -55,8 +59,10 @@ AUTHORS = {
     "clara-bennett": {
         "name": "Clara Bennett", "short": "Clara", "season": "Grief & remembering Mom", "panel": "p-sand", "accent": "#b4651f",
         "emblem": "forget.webp", "ew": 360, "eh": 345,
-        "tagline": "Journals and keepsakes for daughters who lost their mother.",
-        "bio": "Grief that doesn't follow a timeline or a rulebook. Clara's journals are not about getting over it. They are about carrying it, honoring her, and keeping her close on the anniversaries and the ordinary days.",
+        "tagline": "There is no right way to miss your mother. There is yours.",
+        "bio": "Clara Bennett writes for daughters who lost their mother, whether it was last month or twenty years ago. For the birthdays that still catch in your throat, and the ordinary Tuesdays when you reach for the phone to call her.",
+        "story": ["Her journals are not about getting over it. Grief keeps no calendar and follows no rulebook. They are about carrying it, honoring her and keeping her close: her recipes, her handwriting, the questions you still have, the letters you never got to send.", "There are no silver linings here and no \"everything happens for a reason\". Just room for your truth, whatever it is on the day you open the book."],
+        "knows": [["Only the loss of a mother", "Never generic grief. Every page is written for a daughter missing her mom."], ["Grief without a timeline", "For the anniversaries and the ordinary days, with no deadline to feel better."], ["Her memory, kept", "Keepsake pages for her recipes, her handwriting and the stories only you remember."], ["No forced positivity", "Nothing to fix and nothing to rush. Your grief is allowed to be exactly what it is."]],
         "books": [{"title": "Grief Journal for the Loss of a Mother", "cover": "grief-journal-loss-of-mother", "ch": 720,
                    "dek": "Reflections, guided prompts, letters and keepsake pages for daughters missing their mom.",
                    "links": [("Paperback", "B0HT2BKZFZ"), ("Hardcover", "B0HT25TPC5")], "review": "B0HT2BKZFZ", "readers": "grief-journal"}],
@@ -67,8 +73,10 @@ AUTHORS = {
     "claire-harmon": {
         "name": "Claire Harmon", "short": "Claire", "season": "Perimenopause", "panel": "p-lilac", "accent": "#7d52c9",
         "emblem": "lavender.webp", "ew": 360, "eh": 429,
-        "tagline": "The emotional side of perimenopause, finally named.",
-        "bio": "Workbooks for the anxiety, brain fog, broken sleep and rage that can arrive with perimenopause. Plain language, practical tools, zero shame.",
+        "tagline": "You are not losing your mind. You might be in perimenopause.",
+        "bio": "Claire Harmon writes for the woman who never thought of herself as anxious, until now. The racing heart at 4 a.m., the word that vanishes mid-sentence, the rage that feels bigger than the moment. Many of her readers have been told it's just stress. Claire gives it a name.",
+        "story": ["She takes one symptom per book, starting with anxiety and brain fog, and gives it the room the all-in-one guides never do. The hormone science comes in plain words. Chapters are short and end with something to do, because she writes for a tired brain, not a perfect one.", "She also helps you walk into your doctor's appointment ready: what to track, what to say and the treatment options laid out without pushing any of them. Her plans bend to green, yellow and red days, and missing one resets nothing."],
+        "knows": [["One symptom, done properly", "A whole book for each symptom, instead of a few pages in a guide that covers everything."], ["Written for brain fog", "Short sentences, short chapters and one clear next step."], ["Ready for the appointment", "A symptom summary, words to say and questions to ask, with no treatment sold or pushed."], ["Checked at the source", "Every study she names is checked against the original paper, with its author and year."]],
         "books": [{"title": "Perimenopause Anxiety Workbook", "cover": "perimenopause-anxiety-workbook", "ch": 720,
                    "dek": "A 30-day guided workbook with trackers and 10-minute calm strategies.",
                    "links": [("Paperback", "B0HQFBDRF9"), ("Kindle", "B0HQFZ15DW")], "review": "B0HQFBDRF9", "readers": "perimenopause-anxiety"},
@@ -84,13 +92,13 @@ AUTHORS = {
     "amelia-larkin": {
         "name": "Amelia Larkin", "short": "Amelia", "season": "Stories for girls & grown-ups", "panel": "p-sky", "accent": "#16807f",
         "emblem": "sunflower.webp", "ew": 360, "eh": 360, "portrait_alt": "Illustrated portrait of Amelia Larkin",
-        "tagline": "Short stories for girls aged 8 to 10, with something to do together.",
-        "seo_title": "Amelia Larkin | Inspiring Stories for Girls with Mother-Daughter Activities",
+                "seo_title": "Amelia Larkin | Inspiring Stories for Girls with Mother-Daughter Activities",
         "seo_desc": "Short, full-color stories for girls aged 8 to 10 about everyday brave moments, each one followed by a Together "
                     "activity for a girl and her mom, grandma or any grown-up she trusts.",
-        "bio": "Amelia Larkin writes short stories for girls and the grown-ups who love them. Every story ends the same way: with something "
-               "to do together. Everyday moments girls aged 8 to 10 know, full-color illustrations, and a page for each of you. "
-               "No lectures and no morals at the end.",
+        "tagline": "Girls grow brave by practicing, with someone who loves them right beside them.",
+        "bio": "Amelia Larkin writes for girls aged 8 to 10 and the women who love them. She knows the moments that feel enormous at that age: the wrong answer in front of the whole class, the friend who suddenly sits with someone else, the little voice that says don't even try.",
+        "story": ["She also knows a speech about confidence rarely reaches a girl. So her stories end without a moral. Instead, they hand the book to both of you: a Together page where she leads, you join in, and you both draw, plan, play or practice the words for next time.", "She believes some of the best conversations happen side by side: over a pancake, on a bus seat, at the kitchen table with a pencil. A Together person can be a mom, a grandma, an aunt or a godmother. Any woman who loves her."],
+        "knows": [["No lectures, no morals", "The story stays open. The conversation does the work."], ["She leads, you join", "She picks, she speaks first, and she can always say Pass."], ["Praise for the effort", "Notes for the grown-up with words to try, praising what she did, never \"smart\" or \"perfect\"."], ["Practice, not just reading", "Pretend practice, games you win together and small plans for her real week."]],
         "books": [],
         "planned": ["Inspiring Stories for Girls (ages 8 to 10)", "Inspiring Stories for Boys", "Friendship Stories for Girls",
                     "A Mother-Daughter Guided Journal", "Confidence Stories for Tween Girls (ages 10 to 12)"],
@@ -476,13 +484,18 @@ def build():
                          for o in ORDER if o != k)
         empty = (f'<div class="side-book side-empty"><div><p class="eyebrow">The books</p><h3>Her first book is on the way</h3>'
                  f'<p class="muted">{e(d["short"])} is finishing the books listed here. They will arrive in print first.</p></div></div>')
+        story = "".join(f'<p class="muted">{e(t)}</p>' for t in d.get("story", []))
+        knows = (f'<section class="sec knows-sec"><div class="wrap"><h2 class="h2">What {e(d["short"])} brings to every book</h2>'
+                 f'<div class="knows" style="--accent:{d["accent"]}">'
+                 + "".join(f'<div class="know"><h3>{e(h)}</h3><p class="muted">{e(t)}</p></div>' for h, t in d.get("knows", []))
+                 + '</div></div></section>\n') if d.get("knows") else ""
         journal = (f'<section class="sec"><div class="wrap"><h2 class="h2">From {e(d["short"])}\'s journal</h2><div class="jgrid">{"".join(card(x) for x in mine)}</div></div></section>\n'
                    if mine else "")
         body = f'''<section class="author-hero wrap">
   <div class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></div>
-  <div class="author-intro"><p class="eyebrow">{e(d["season"])}</p><h1>{e(d["name"])}</h1><p class="article-dek">{e(d["tagline"])}</p><p class="muted">{e(d["bio"])}</p></div>
+  <div class="author-intro"><p class="eyebrow">{e(d["season"])}</p><h1>{e(d["name"])}</h1><p class="article-dek">{e(d["tagline"])}</p><p class="muted">{e(d["bio"])}</p>{story}</div>
 </section>
-{journal}<section class="sec{" sec-top0" if mine else ""}"><div class="wrap author-books">{books if books else empty}
+{knows}{journal}<section class="sec{" sec-top0" if mine else ""}"><div class="wrap author-books">{books if books else empty}
   <div class="planned"><p class="eyebrow">In the works</p><ul>{planned}</ul></div></div></section>
 <section class="sec sec-top0"><div class="wrap"><h2 class="h2">The other authors</h2><div class="others">{others}</div></div></section>'''
         (ROOT / "authors" / f"{k}.html").write_text(page(d.get("seo_title") or f'{d["name"]} | Bloom Editorial', d.get("seo_desc") or d["tagline"],
