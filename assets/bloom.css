@@ -123,7 +123,8 @@ button { font: inherit; color: inherit; }
 .seasons-sec { overflow-x: clip; }
 .g4 { width: 560px; height: 560px; left: -160px; top: 30%; background: rgb(255 120 160 / .32); }
 .g5 { width: 520px; height: 520px; right: -140px; top: 10%; background: rgb(255 190 140 / .34); }
-.seasons { margin-top: clamp(32px, 4vw, 52px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.seasons { margin-top: clamp(32px, 4vw, 52px); display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.seasons > .season { grid-column: span 2; } .seasons > .season:nth-child(n+4) { grid-column: span 3; }
 .season { display: flex; flex-direction: column; padding: 12px 12px 22px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px rgb(31 36 64 / .05), 0 24px 50px -30px rgb(31 36 64 / .35); transition: transform .6s var(--spring), box-shadow .6s var(--spring); }
 .season:hover { transform: translateY(-8px); box-shadow: 0 0 0 1px rgb(31 36 64 / .05), 0 40px 70px -34px rgb(31 36 64 / .45); }
 .season-panel { position: relative; overflow: hidden; border-radius: 20px; padding: 20px 20px 22px; min-height: 300px; display: flex; flex-direction: column; }
@@ -145,7 +146,7 @@ button { font: inherit; color: inherit; }
 .checks li { position: relative; padding-left: 28px; line-height: 1.4; }
 .checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--ink); color: #fff; font: 700 .62rem/18px var(--body); text-align: center; }
 .foot-note { margin: 18px 10px 0; font-size: .85rem; color: #8a8b98; display: flex; align-items: center; gap: 8px; }
-@media (max-width: 1080px) { .seasons { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1080px) { .seasons { grid-template-columns: repeat(2, minmax(0, 1fr)); } .seasons > .season, .seasons > .season:nth-child(n+4) { grid-column: auto; } }
 @media (max-width: 560px) { .seasons { grid-template-columns: 1fr; } .season-panel { min-height: 0; } }
 
 /* Practice */
@@ -272,7 +273,7 @@ button { font: inherit; color: inherit; }
 .book:hover { transform: translateY(-6px); }
 .book > img { width: 58%; margin: 0 auto; border-radius: 4px; box-shadow: 0 2px 4px rgb(31 36 64 / .1), 0 26px 40px -22px rgb(31 36 64 / .55); transition: transform .8s var(--spring); }
 .book:hover > img { transform: rotate(-2deg) scale(1.03); }
-.b-rose { background: var(--rose-soft); } .b-mint { background: var(--mint-soft); } .b-lilac { background: var(--lilac-soft); }
+.b-rose { background: var(--rose-soft); } .b-mint { background: var(--mint-soft); } .b-lilac { background: var(--lilac-soft); } .b-sand { background: var(--sand-soft); } .b-sky { background: #e6f5f3; }
 .book h3 { margin: 8px 0 8px; font-size: 1.45rem; line-height: 1.12; }
 .formats { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
 .formats a { padding: 9px 15px; border-radius: 999px; background: #fff; font-weight: 600; font-size: .9rem; text-decoration: none; transition: background .3s, color .3s; }
@@ -561,3 +562,5 @@ a.jpill { display: inline-block; text-decoration: none; color: var(--ink); }
 .know .muted { margin-top: 8px; }
 .author-intro .muted + .muted { margin-top: 12px; }
 .knows-sec { padding-bottom: 0; }
+
+@media (max-width: 560px) { .side-book { grid-template-columns: 1fr; gap: 16px; } .side-book img { width: 140px; } }

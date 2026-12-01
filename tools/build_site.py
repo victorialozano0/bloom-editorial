@@ -88,7 +88,7 @@ AUTHORS = {
                     "The Complete Perimenopause Workbook"],
     },
     # Línea infantil (R-36). Retrato ilustrado en el estilo de la marca, nunca foto realista (docs/marcas/amelia-larkin.md).
-    # El primer libro pasa a "books" cuando tenga ASIN (R-25: solo se enlaza lo que se puede comprar).
+    # Inspiring Stories for Girls LIVE en papel el 2026-12-01 (ASIN B0HT8C7VH3). Solo se enlaza lo que se puede comprar.
     "amelia-larkin": {
         "name": "Amelia Larkin", "short": "Amelia", "season": "Stories for girls & grown-ups", "panel": "p-sky", "accent": "#16807f",
         "emblem": "sunflower.webp", "ew": 360, "eh": 360, "portrait_alt": "Illustrated portrait of Amelia Larkin",
@@ -99,8 +99,10 @@ AUTHORS = {
         "bio": "Amelia Larkin writes for girls aged 8 to 10 and the women who love them. She knows the moments that feel enormous at that age: the wrong answer in front of the whole class, the friend who suddenly sits with someone else, the little voice that says don't even try.",
         "story": ["She also knows a speech about confidence rarely reaches a girl. So her stories end without a moral. Instead, they hand the book to both of you: a Together page where she leads, you join in, and you both draw, plan, play or practice the words for next time.", "She believes some of the best conversations happen side by side: over a pancake, on a bus seat, at the kitchen table with a pencil. A Together person can be a mom, a grandma, an aunt or a godmother. Any woman who loves her."],
         "knows": [["No lectures, no morals", "The story stays open. The conversation does the work."], ["She leads, you join", "She picks, she speaks first, and she can always say Pass."], ["Praise for the effort", "Notes for the grown-up with words to try, praising what she did, never \"smart\" or \"perfect\"."], ["Practice, not just reading", "Pretend practice, games you win together and small plans for her real week."]],
-        "books": [],
-        "planned": ["Inspiring Stories for Girls (ages 8 to 10)", "Inspiring Stories for Boys", "Friendship Stories for Girls",
+        "books": [{"title": "Inspiring Stories for Girls", "cover": "girls-confidence-stories", "ch": 720,
+                   "dek": "Ten short, full-color stories, each followed by a Together activity for a girl and the grown-up who loves her.",
+                   "links": [("Paperback", "B0HT8C7VH3")], "review": "B0HT8C7VH3"}],
+        "planned": ["Inspiring Stories for Boys", "Friendship Stories for Girls",
                     "A Mother-Daughter Guided Journal", "Confidence Stories for Tween Girls (ages 10 to 12)"],
     },
 }
@@ -342,7 +344,7 @@ PEEK = [
                 "Your body is not your enemy. It is responding to a real, massive hormonal shift with the tools it has. You're simply giving it better ones."],
      "ex_title": "\"I'm Having the Thought That...\"", "ex_time": "3 to 5 minutes",
      "ex_intro": "This exercise creates distance between you and an anxious thought, not by changing the thought, but by changing your relationship to it.",
-     "safety": "If you're currently in acute distress or crisis, please reach out to a mental health professional. This technique works best for the everyday anxiety spiral, not a mental health emergency.",
+     "safety": "This technique works best for the everyday anxiety spiral. If you feel this way most days, talk to your doctor.",
      "steps": ["Identify the anxious thought that is most active right now. Don't reach for the most logical one. Write the one that actually keeps arriving, exactly as it sounds in your head.",
                "Now rewrite that thought using the stem: \"I'm having the thought that...\"",
                "Read your rewritten sentence aloud or in your head. Notice how it feels different from the original. You don't need to believe it is different. Just notice if there's any shift, even a small one.",
