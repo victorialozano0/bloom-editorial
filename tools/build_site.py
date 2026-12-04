@@ -310,10 +310,10 @@ PEEK = [
      "safety": "If you're prone to lightheadedness or hyperventilation, go slowly with the double inhale and reduce the exhale duration on your first attempt. If you feel dizzy, return to normal breathing immediately.",
      "steps": ["Inhale fully through your nose. (4 counts)",
                "Without exhaling, take a second, shorter sniff through your nose on top of the first inhale, as if you're topping off a nearly full glass. You'll feel your chest and belly expand further.",
-               "Now exhale slowly and completely through your mouth, lips slightly parted, for 6 to 8 counts. Let it be longer than feels necessary. Let your shoulders drop on the way out.",
-               "Pause naturally at the bottom of the exhale, 1 to 2 seconds.",
+               "Now exhale slowly and completely through your mouth, lips slightly parted, for 6–8 counts. Let it be longer than feels necessary. Let your shoulders drop on the way out.",
+               "Pause naturally at the bottom of the exhale, 1–2 seconds.",
                "Return to normal breathing. Notice the quality of your next few breaths."],
-     "outro": "Feeling nothing is also normal. Do 2 or 3 cycles and notice cumulatively."},
+     "outro": "Feeling nothing: also normal. Do 2–3 cycles and notice cumulatively."},
     {"id": "faith", "chip": "Faith that feels far", "author": "hannah-grace", "book": 0,
      "feeling": "You keep praying, and you can't feel a thing.",
      "quotes": ["Your wound doesn't have to be the worst wound in the room to deserve a name.",
@@ -333,7 +333,7 @@ PEEK = [
      "ex_title": "Read, Notice, Pray, Live It", "ex_time": "A few quiet minutes and a pen",
      "ex_intro": "An old, slow way of reading Scripture called lectio divina. Take your time with each step. \"Then shall ye call upon me, and ye shall go and pray unto me, and I will hearken unto you. And ye shall seek me, and find me, when ye shall search for me with all your heart.\" (Jeremiah 29:12-13, KJV)",
      "safety": "",
-     "steps": ["Read the verse slowly, twice. Circle the word that catches your attention.",
+     "steps": ["Read the verse slowly, twice. Circle the word above that catches your attention.",
                "The word or phrase that stayed with me.",
                "What I want to say to God about it.",
                "One thing I will do today because of this verse."],
@@ -342,8 +342,8 @@ PEEK = [
      "feeling": "It's 3 a.m. again, and you don't recognize yourself.",
      "quotes": ["You are not your thoughts. You are the person noticing them. That distance is everything.",
                 "Your body is not your enemy. It is responding to a real, massive hormonal shift with the tools it has. You're simply giving it better ones."],
-     "ex_title": "\"I'm Having the Thought That...\"", "ex_time": "3 to 5 minutes",
-     "ex_intro": "This exercise creates distance between you and an anxious thought, not by changing the thought, but by changing your relationship to it.",
+     "ex_title": "\"I'm Having the Thought That...\"", "ex_time": "About 3 minutes",
+     "ex_intro": "Use it for the thought-spiral: the 3 a.m. loop, the rumination after a hard conversation, or when you're too flooded to focus on breathing. Sit or lie somewhere you won't be interrupted.",
      "safety": "This technique works best for the everyday anxiety spiral.",
      "steps": ["Identify the anxious thought that is most active right now. Don't reach for the most logical one. Write the one that actually keeps arriving, exactly as it sounds in your head.",
                "Now rewrite that thought using the stem: \"I'm having the thought that...\"",
@@ -410,8 +410,8 @@ def build_peek():
 <section class="peek-sec" id="mom" aria-labelledby="mom-h"><div class="wrap"><div class="peek-mom p-sand">
   <p class="eyebrow peek-eyebrow">{e(AUTHORS["clara-bennett"]["season"])}</p>
   <h2 id="mom-h">You reach for the phone to call her, and then you remember.</h2>
-  <p>Clara's journals are still being written. Until then, she wrote this for you.</p>
-  <a class="btn btn-sm" href="/journal/reaching-for-the-phone.html">Read Clara's note <span aria-hidden="true">&rarr;</span></a>
+  <p>Clara's first journal is here: <i>Grief Journal for the Loss of a Mother</i>. She also wrote this note for you.</p>
+  <a class="btn btn-sm" href="/authors/clara-bennett.html">See Clara's journal <span aria-hidden="true">&rarr;</span></a> <a class="btn btn-sm" href="/journal/reaching-for-the-phone.html">Read Clara's note <span aria-hidden="true">&rarr;</span></a>
 </div></div></section>"""
     (ROOT / "peek-inside.html").write_text(page("Peek inside | Bloom Editorial", "Real words and real exercises from Bloom Editorial's books for anxiety, a faith that feels far, perimenopause and missing your mom. Try one today.", "/peek-inside.html", body), encoding="utf-8")
 
