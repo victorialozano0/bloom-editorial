@@ -63,7 +63,7 @@
     'Noticeable anxiety. Some physical tension. Still managing.',
     'Significant activation. Difficulty concentrating. Body feels tight. Try the physiological sigh above.',
     'High anxiety. Intrusive thoughts, physical symptoms. Hard to regulate. Try the physiological sigh above.',
-    'Acute distress. Unable to feel grounded. If you feel unsafe, please reach out to someone you trust or call or text 988 (US).'
+    'Acute distress. Unable to feel grounded. Go back to the physiological sigh above, slowly, as many times as you need.'
   ];
   var btns = document.querySelectorAll('[data-level]');
   var desc = document.querySelector('[data-scale-desc]');

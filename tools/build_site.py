@@ -29,7 +29,7 @@ AUTHORS = {
         "bio": "Hannah Grace writes for the woman who sings on Sunday and cries in the car on Monday. Grief, anxiety, betrayal, the quiet ache of feeling unseen: she does not rush past any of it, and she never hands you a verse like a bandage.",
         "story": ["Her studies walk with one wound from beginning to end, the way Scripture does with Joseph in the pit, Nehemiah at the broken wall and the woman at the well with her water jar. You read the passage word for word, you see where it sits in the story, and then you pick up a pen. In her books, healing is something you work through, not something you skim.", "She makes room for lament. She knows forgiveness is not the same as going back. And none of it has to be done alone: every question is written so a small group can sit with it too."],
         "knows": [["Scripture in its setting", "The full verse and its context, with the original Hebrew or Greek word only when a source confirms it. No verse pulled out of its story."], ["A path, not a pile of verses", "Each book follows one theme, week by week, from naming the hurt to walking out whole."], ["Practices with a name", "Lament, the Lie Audit, the Nehemiah wall map and a different prayer practice for each of 52 weeks. Never the same blank page twice."], ["Honest, never forced", "Room for sorrow and hard questions, with no pressure to feel better on schedule."]],
-        "books": [{"title": "Healing Bible Study for Women", "cover": "healing-bible-study-for-women", "ch": 768,
+        "books": [{"title": "Healing Bible Study for Women", "cover": "healing-bible-study-for-women", "ch": 720,
                    "dek": "A 6-week, Scripture-based journey to restore your broken heart and renew your mind.",
                    "links": [("Paperback", "B0H17PD38W"), ("Kindle", "B0H18ZX2SX"), ("Hardcover", "B0HQDCMYZH")],
                    "review": "B0H17PD38W", "readers": "healing-bible-study"},
@@ -49,7 +49,7 @@ AUTHORS = {
         "bio": "Maya Chen writes for people who understand their anxiety in their head and still feel it in their chest, their jaw, their stomach at 3 a.m. They have tried the apps and the breathing videos. What they need is something the body can actually do.",
         "story": ["Her books are short, guided practices for a nervous system stuck on alert, sorted by the moment you need them: under two minutes for a spike, five to ten for every day, fifteen or more when you have room to go deeper. Each one comes with clear steps, gentler options and who should skip it.", "And she tells you the truth about the science. Every practice carries an honest evidence label, from Strong to Limited, because you deserve to know what the research says before you trust your body to it."],
         "knows": [["Evidence, labeled", "Strong, Moderate, Preliminary or Limited, printed on every practice. No vague \"science-backed\"."], ["The science in plain words", "The vagus nerve, the breath and polyvagal ideas explained without jargon and without overselling them."], ["Checked at the source", "Every study she names is checked against the original paper, with its author and year."], ["Everything on the page", "No apps, QR codes or videos required. Just the book and a few minutes."]],
-        "books": [{"title": "Vagus Nerve Exercises for Anxiety", "cover": "vagus-nerve-exercises-for-anxiety", "ch": 768,
+        "books": [{"title": "Vagus Nerve Exercises for Anxiety", "cover": "vagus-nerve-exercises-for-anxiety", "ch": 720,
                    "dek": "A 10-minute daily reset with step-by-step practices you can actually do.",
                    "links": [("Paperback", "B0H19KD54V"), ("Kindle", "B0H19DC7YS"), ("Hardcover", "B0H19KSCRL")],
                    "review": "B0H19KD54V", "readers": "vagus-nerve"}],
@@ -79,10 +79,10 @@ AUTHORS = {
         "knows": [["One symptom, done properly", "A whole book for each symptom, instead of a few pages in a guide that covers everything."], ["Written for brain fog", "Short sentences, short chapters and one clear next step."], ["Ready for the appointment", "A symptom summary, words to say and questions to ask, with no treatment sold or pushed."], ["Checked at the source", "Every study she names is checked against the original paper, with its author and year."]],
         "books": [{"title": "Perimenopause Anxiety Workbook", "cover": "perimenopause-anxiety-workbook", "ch": 720,
                    "dek": "A 30-day guided workbook with trackers and 10-minute calm strategies.",
-                   "links": [("Paperback", "B0HQFBDRF9"), ("Kindle", "B0HQFZ15DW")], "review": "B0HQFBDRF9", "readers": "perimenopause-anxiety"},
-                  {"title": "The Perimenopause Brain Fog Workbook", "cover": "perimenopause-brain-fog-book", "ch": 768,
+                   "links": [("Paperback", "B0HQFBDRF9"), ("Kindle", "B0HQFZ15DW"), ("Hardcover", "B0HT8LX797")], "review": "B0HQFBDRF9", "readers": "perimenopause-anxiety"},
+                  {"title": "The Perimenopause Brain Fog Workbook", "cover": "perimenopause-brain-fog-book", "ch": 720,
                    "dek": "Map your memory lapses, build paper backups for focus and prepare for your doctor's visit.",
-                   "links": [("Paperback", "B0HSLXYB6S"), ("Kindle", "B0HSM98BB3")], "review": "B0HSLXYB6S", "readers": "brain-fog"}],
+                   "links": [("Paperback", "B0HSLXYB6S"), ("Kindle", "B0HSM98BB3"), ("Hardcover", "B0HT8WVV8B")], "review": "B0HSLXYB6S", "readers": "brain-fog"}],
         "planned": ["My Perimenopause Journal", "Perimenopause Daily Symptom Tracker",
                     "Sleep Through Perimenopause", "The HRT Decision Workbook", "Perimenopause Mood & Rage Workbook",
                     "The Complete Perimenopause Workbook"],
@@ -140,7 +140,7 @@ def foot():
   <div class="wrap foot-in">
     <a class="logo" href="/" aria-label="Bloom Editorial, home"><img class="logo-h" src="/img/brand/bloom-logo-horizontal.png" width="2172" height="724" alt="Bloom Editorial"></a>
     <ul aria-label="Explore"><li><a href="/journal/">Journal</a></li>{links}</ul>
-    <p class="legal">&copy; <span data-year>2026</span> Bloom Editorial, a <a href="https://liboprint.com">Libo</a> imprint. Our books support, but never replace, care from a doctor or licensed therapist. This site counts visits and clicks without cookies or personal data. <a href="/privacy.html">Privacy</a></p>
+    <p class="legal">&copy; <span data-year>2026</span> Bloom Editorial, a <a href="https://liboprint.com">Libo</a> imprint. Our books support, but never replace, medical care. This site counts visits and clicks without cookies or personal data. <a href="/privacy.html">Privacy</a></p>
   </div>
 </footer>'''
 
@@ -344,7 +344,7 @@ PEEK = [
                 "Your body is not your enemy. It is responding to a real, massive hormonal shift with the tools it has. You're simply giving it better ones."],
      "ex_title": "\"I'm Having the Thought That...\"", "ex_time": "3 to 5 minutes",
      "ex_intro": "This exercise creates distance between you and an anxious thought, not by changing the thought, but by changing your relationship to it.",
-     "safety": "This technique works best for the everyday anxiety spiral. If you feel this way most days, talk to your doctor.",
+     "safety": "This technique works best for the everyday anxiety spiral.",
      "steps": ["Identify the anxious thought that is most active right now. Don't reach for the most logical one. Write the one that actually keeps arriving, exactly as it sounds in your head.",
                "Now rewrite that thought using the stem: \"I'm having the thought that...\"",
                "Read your rewritten sentence aloud or in your head. Notice how it feels different from the original. You don't need to believe it is different. Just notice if there's any shift, even a small one.",
