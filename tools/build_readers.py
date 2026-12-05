@@ -42,10 +42,40 @@ def the(title, slug=""):
     return "" if title.startswith("The ") or slug == "vagus-nerve" else "the "
 
 
+# Brevo's embed comes in its own look (Helvetica, grey box, "EMAIL" placeholder, Spanish locale and messages).
+# The pasted file stays as Brevo gives it; these swaps bring it into the site's type and voice (A87), and the
+# rest of the look is in assets/bloom.css (.readers-form .sib-*). Every swap must hit, or the build stops.
+FORM_SWAPS = [
+    ("font-family:Helvetica, sans-serif;", "font-family:inherit;"),
+    ("font-family: Helvetica, sans-serif;", "font-family:inherit;"),
+    ('placeholder="EMAIL"', 'placeholder="you@example.com"'),
+    ('<input type="hidden" name="locale" value="es">', '<input type="hidden" name="locale" value="en">'),
+    ("window.LOCALE = 'es';", "window.LOCALE = 'en';"),
+    ("window.REQUIRED_CODE_ERROR_MESSAGE = 'Elige un código de país';", "window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';"),
+    ('window.INVALID_DATE = "Introduce una fecha válida";', 'window.INVALID_DATE = "Please enter a valid date";'),
+    ("window.REQUIRED_MULTISELECT_MESSAGE = 'Selecciona al menos una opción';", "window.REQUIRED_MULTISELECT_MESSAGE = 'Please choose at least one option';"),
+    ("selectedList: '{quantity} lista seleccionada'", "selectedList: '{quantity} list selected'"),
+    ("selectedLists: '{quantity} listas seleccionadas'", "selectedLists: '{quantity} lists selected'"),
+    ("selectedOption: '{quantity} seleccionado'", "selectedOption: '{quantity} selected'"),
+    ("selectedOptions: '{quantity} seleccionados'", "selectedOptions: '{quantity} selected'"),
+]
+BUTTON = {"SEND MY PAGES": "Send my pages", "SEND MY GIFT": "Send my gift"}  # one of them per form
+
+
 def form(slug):
     """Brevo form block for this page (only the Begin/End Brevo Form markup), or "" while sign-up is not open."""
     f = ROOT / "tools" / "forms" / f"{slug}.html"
-    return f.read_text(encoding="utf-8") if f.exists() else ""
+    if not f.exists():
+        return ""
+    s = f.read_text(encoding="utf-8")
+    for old, new in FORM_SWAPS:
+        if old not in s:
+            raise SystemExit(f"tools/forms/{slug}.html: Brevo markup changed, swap not found: {old[:60]}")
+        s = s.replace(old, new)
+    hits = [k for k in BUTTON if k in s]
+    if len(hits) != 1:
+        raise SystemExit(f"tools/forms/{slug}.html: button text not found")
+    return s.replace(hits[0], BUTTON[hits[0]])
 
 
 # Each sheet is one or two pages of the live interior, copied unchanged into the PDF by
