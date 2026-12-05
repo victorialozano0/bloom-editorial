@@ -1,0 +1,146 @@
+{
+  "authors": {
+    "hannah-grace": {
+      "readers_eyebrow": "From Hannah's {kind}, for you",
+      "readers_h1": "Pages to pray through, <em>pen in hand.</em>",
+      "readers_lede": "{moment} {n} pages from {the}<i>{book}</i>, to print and keep beside your Bible. Leave your email and we'll send them, with a note when {short} has a new book.",
+      "list_heading": "What's waiting for you",
+      "after_list": "These are the same pages that are in the book, so you can keep writing after yours is full. Tuck one in your Bible for the week.",
+      "form_note": "First you'll get one email asking you to confirm. You only join after you click it, and every email has a one-click unsubscribe. Here is our <a href=\"{privacy}\">privacy policy</a>.",
+      "no_book": "Don't have the book yet? <a href=\"{amazon}\">See it on Amazon</a>.",
+      "thanks_eyebrow": "Welcome",
+      "thanks_h1": "Your pages are <em>waiting for you.</em>",
+      "thanks_lede": "Thank you for coming. Your pages from {the}<i>{book}</i> are below, and the link is in your inbox too. Print them, find a pen and a quiet corner, and begin wherever you are today.",
+      "thanks_btn": "Download your pages (PDF)",
+      "review_eyebrow": "One small kindness",
+      "review_h2": "Has the book met you somewhere?",
+      "review_p": "An honest rating, or one sentence about the page you returned to, helps another woman find {the}<i>{book}</i> in her own hard season.",
+      "review_btn": "Rate the book on Amazon",
+      "review_note": "It's never required. Your pages are yours either way.",
+      "spam_note": "Can't find the email? Look in your spam or promotions folder. It comes from Bloom Editorial, bloom@liboprint.com.",
+      "more_link": "More from {short}",
+      "doi_subject": "One click, and your pages are on their way",
+      "doi_h1": "One quiet click first",
+      "doi_p": "You asked for the pages from {the}<i>{book}</i>. Click below so we know this address is yours, and we'll send them right away.",
+      "doi_btn": "Yes, send my pages",
+      "doi_ignore": "If you didn't ask for this, ignore this email. Nothing will happen, and you won't be added to any list.",
+      "welcome_eyebrow": "From {name}",
+      "welcome_h1": "Here are your pages. Come as you are.",
+      "welcome_btn": "Get your pages",
+      "welcome_print": "Print them at \"fit to page\" on any home printer, as many times as you need.",
+      "welcome_list_note": "Now and then I'll write when I have a new book, or when there's a chance to read one before it is published. That's all. Every newsletter has a one-click unsubscribe link, and you can also just reply to this email to stop hearing from me.",
+      "welcome_review": "If the book has kept you company, an honest rating on Amazon helps another woman find it. It's never required, and your pages are yours either way.",
+      "welcome_signoff": "With warmth,"
+    },
+    "maya-chen": {
+      "readers_eyebrow": "From Maya's {kind}, for you",
+      "readers_h1": "A few pages for the days <em>your body is loud.</em>",
+      "readers_lede": "{moment} {n} pages from {the}<i>{book}</i>, to print and keep where you'll see them. Leave your email and we'll send them, with a note when {short} has a new book.",
+      "list_heading": "What you'll have in your hands",
+      "after_list": "These are the same pages that are in the book, so you can keep using them once yours is full. Tape one inside a cupboard door, where your morning starts.",
+      "form_note": "First you'll get one email asking you to confirm. You only join after you click it, and every email has a one-click unsubscribe. Here is our <a href=\"{privacy}\">privacy policy</a>.",
+      "no_book": "Don't have the book yet? <a href=\"{amazon}\">See it on Amazon</a>.",
+      "thanks_eyebrow": "You're here",
+      "thanks_h1": "Your pages are <em>ready when you are.</em>",
+      "thanks_lede": "Thank you for being here. Your pages from {the}<i>{book}</i> are below, and the link is in your inbox too. Print them, put one where your hands will find it, and start wherever is easiest today.",
+      "thanks_btn": "Download your pages (PDF)",
+      "review_eyebrow": "If you have a minute",
+      "review_h2": "Has the book been useful to you?",
+      "review_p": "An honest rating, or one line about the practice you reach for most, helps someone else find {the}<i>{book}</i> when they go looking.",
+      "review_btn": "Rate the book on Amazon",
+      "review_note": "It's never required. Your pages are yours either way.",
+      "spam_note": "Can't find the email? Look in your spam or promotions folder. It comes from Bloom Editorial, bloom@liboprint.com.",
+      "more_link": "More from {short}",
+      "doi_subject": "One click, and your pages are on their way",
+      "doi_h1": "One small step first",
+      "doi_p": "You asked for the pages from {the}<i>{book}</i>. Click below so we know this address is yours, and we'll send them right away.",
+      "doi_btn": "Yes, send my pages",
+      "doi_ignore": "If you didn't ask for this, ignore this email. Nothing will happen, and you won't be added to any list.",
+      "welcome_eyebrow": "From {name}",
+      "welcome_h1": "Here are your pages. Start small.",
+      "welcome_btn": "Get your pages",
+      "welcome_print": "Print them at \"fit to page\" on any home printer, as many times as you need.",
+      "welcome_list_note": "Now and then I'll write when I have a new book, or when there's a chance to read one before it is published. That's all. Every newsletter has a one-click unsubscribe link, and you can also just reply to this email to stop hearing from me.",
+      "welcome_review": "If the book has been useful to you, an honest rating on Amazon helps someone else find it. It's never required, and your pages are yours either way.",
+      "welcome_signoff": "Take your time,"
+    },
+    "claire-harmon": {
+      "readers_eyebrow": "From Claire's {kind}, for you",
+      "readers_h1": "For the days your brain <em>has other plans.</em>",
+      "readers_lede": "{moment} {n} pages from {the}<i>{book}</i> to print whenever you need them. Leave your email and we'll send them, with a note when {short} has a new book.",
+      "list_heading": "The pages, in plain words",
+      "after_list": "These are the same pages that are in the book, so you can keep going after yours is full. Put one on the fridge door. Nobody is grading it.",
+      "form_note": "First you'll get one email asking you to confirm. You only join after you click it, and every email has a one-click unsubscribe. Here is our <a href=\"{privacy}\">privacy policy</a>.",
+      "no_book": "Don't have the book yet? <a href=\"{amazon}\">See it on Amazon</a>. No rush.",
+      "thanks_eyebrow": "Done. That was the only step.",
+      "thanks_h1": "Your pages are <em>right here.</em>",
+      "thanks_lede": "Thank you for coming. Your pages from {the}<i>{book}</i> are below, and the link is in your inbox for the day you can't remember where you saved them. Print a fresh sheet whenever you need one.",
+      "thanks_btn": "Download your pages (PDF)",
+      "review_eyebrow": "Only if you feel like it",
+      "review_h2": "Has the book been useful?",
+      "review_p": "An honest rating, or one sentence about the page you used most, helps another woman find {the}<i>{book}</i> on the day she goes looking.",
+      "review_btn": "Rate the book on Amazon",
+      "review_note": "Never required. Your pages are yours either way.",
+      "spam_note": "Can't find the email? Look in your spam or promotions folder. It comes from Bloom Editorial, bloom@liboprint.com.",
+      "more_link": "More from {short}",
+      "doi_subject": "One click, then your pages",
+      "doi_h1": "One click. That's the whole task.",
+      "doi_p": "You asked for the pages from {the}<i>{book}</i>. Click below so we know this address is yours, and we'll send them right away.",
+      "doi_btn": "Yes, send my pages",
+      "doi_ignore": "If you didn't ask for this, ignore this email. Nothing will happen, and you won't be added to any list.",
+      "welcome_eyebrow": "From {name}",
+      "welcome_h1": "Here are your pages. No deadline.",
+      "welcome_btn": "Get your pages",
+      "welcome_print": "Print them at \"fit to page\" on any home printer, as many times as you need.",
+      "welcome_list_note": "Now and then I'll write when I have a new book, or when there's a chance to read one before it is published. That's all. Every newsletter has a one-click unsubscribe link, and you can also just reply to this email to stop hearing from me.",
+      "welcome_review": "If the book has been useful, an honest rating on Amazon helps another woman find it. Never required, and your pages are yours either way.",
+      "welcome_signoff": "Warmly,"
+    }
+  },
+  "books": {
+    "brain-fog": {
+      "moment": "For the morning the word won't come, and the appointment you want on one page.",
+      "welcome_subject": "Your pages, for the foggy mornings",
+      "welcome_intro": "Write the Red-Day Letter on a clearer day, and keep the plan sheet where a Red day can find it. These pages from the Brain Fog Workbook are yours to print as often as you need:"
+    },
+    "perimenopause-anxiety": {
+      "moment": "For the anxious thought that sounds like a fact, and the appointment with three questions to ask.",
+      "welcome_subject": "For the thought that sounds like a fact",
+      "welcome_intro": "When a thought arrives sounding like a fact, take it to the Evidence Courtroom and ask it for actual evidence. These pages from the Perimenopause Anxiety Workbook are yours to print as often as you need:",
+      "readers_h1": "For the thought that <em>sounds like a fact.</em>"
+    },
+    "vagus-nerve": {
+      "moment": "For the days your body stays on alert and ten minutes is more than you have.",
+      "welcome_subject": "Your pages, for the short days",
+      "welcome_intro": "Some days ten minutes isn't available. The Minimum Viable Practice is the page for those days, so keep it where your morning starts. Here are your pages from Vagus Nerve Exercises for Anxiety:"
+    },
+    "healing-bible-study": {
+      "moment": "For the ache you smile through on Sunday and haven't yet said out loud to God.",
+      "welcome_subject": "Your pages, with room to be honest",
+      "welcome_intro": "If you don't know where to begin, begin with the lament. It has room for the honest version. Here are your pages from the Healing Bible Study:"
+    },
+    "prayer-journal": {
+      "moment": "For the prayer you keep carrying, and the names you don't want to forget.",
+      "welcome_subject": "For the prayers you keep carrying",
+      "welcome_intro": "Write the names down with the date you started, and keep that page where you pray. Here are your pages from the Daily Prayer Journal:"
+    },
+    "scripture-journal": {
+      "moment": "For the quiet moment when you'd rather copy one verse slowly than hurry through a chapter.",
+      "welcome_subject": "One verse, copied slowly",
+      "welcome_intro": "Begin with one verse and copy it slowly, word for word. When you write it again from memory, peek if you need to. Here are your pages from the Scripture Journal:",
+      "readers_h1": "One verse at a time, <em>pen in hand.</em>"
+    }
+  },
+  "bonus": {
+    "hard-seasons": {
+      "eyebrow": "A thank-you from EverySeasonPages",
+      "h1": "For the page you keep <em>turning back to.</em>",
+      "lede": "Thank you for choosing <i>Scripture for Hard Seasons</i>. Here are tabs to mark the pages you return to, and twelve verse cards to keep close. Leave your email and we'll send them, with an idea now and then for using them.",
+      "list_heading": "What you'll find inside",
+      "thanks_h1": "Your tabs and cards are <em>ready.</em>",
+      "thanks_lede": "Thank you for being here. Your season tabs and verse cards are below, and the link is in your inbox too. Cut them out, mark the page you need this week, and keep one card where you'll see it.",
+      "thanks_btn": "Download your gift (PDF)",
+      "doi_note": "First you'll get one email asking you to confirm. You only join after you click it, and every email has a one-click unsubscribe. Here is our <a href=\"{privacy}\">privacy policy</a>."
+    }
+  }
+}
