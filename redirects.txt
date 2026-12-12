@@ -13,6 +13,7 @@
 /b/perimenopause-anxiety    /authors/claire-harmon.html?utm_source=book&utm_medium=qr&utm_campaign=perimenopause-anxiety#perimenopause-anxiety-workbook   302
 /b/brain-fog                /authors/claire-harmon.html?utm_source=book&utm_medium=qr&utm_campaign=brain-fog#perimenopause-brain-fog-book               302
 /b/grief-journal           /authors/clara-bennett.html?utm_source=book&utm_medium=qr&utm_campaign=grief-journal          302
+/b/devotional              /authors/hannah-grace.html?utm_source=book&utm_medium=qr&utm_campaign=devotional      302
 
 # Short links printed in EverySeasonPages (Etsy) digital products (2026-11-25/26): utm_source=etsy, utm_medium=pdf.
 /b/heal    /authors/hannah-grace.html?utm_source=etsy&utm_medium=pdf&utm_campaign=healing-bible-study#healing-bible-study-for-women    302
