@@ -167,6 +167,18 @@ READERS = {
 }
 
 
+def readers_desc(r, name, n):
+    """Meta description: the book, the author and as many sheet names as fit in 155 characters."""
+    base = f'{n} free printable pages from {r["book"]} by {name}, sent to your email'
+    best = base + "."
+    names = [s.removesuffix("?") for s, _ in r["sheets"]]
+    for k in range(1, len(names) + 1):
+        t = f"{base}, including {' and '.join(names[:k]) if k < 3 else ', '.join(names[:k - 1]) + ' and ' + names[k - 1]}."
+        if len(t) <= 155:
+            best = t
+    return best
+
+
 def readers_page(slug, r):
     a = bs.AUTHORS[r["author"]]
     sheets = "".join(f'<li><b>{e(t)}</b><span>{e(d)}</span></li>' for t, d in r["sheets"])
@@ -193,7 +205,7 @@ def readers_page(slug, r):
 </div></section>'''
     out = ROOT / "readers" / slug
     out.mkdir(parents=True, exist_ok=True)
-    html_ = bs.page(f'Printable pages from {r["book"]} | Bloom Editorial', f'{n} printable pages from {r["book"]} by {a["name"]}.', f"/readers/{slug}/", body)
+    html_ = bs.page(bs.title_tag(f'{r["book"]}: Free Printable Pages'), readers_desc(r, a["name"], n), f"/readers/{slug}/", body)
     if not form_html:
         html_ = html_.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
     (out / "index.html").write_text(html_, encoding="utf-8")

@@ -23,6 +23,8 @@ SITE = "https://bloom.liboprint.com"
 
 AUTHORS = {
     "hannah-grace": {
+        "seo_title": "Hannah Grace | Bible Studies and Prayer Journals for Women",
+        "seo_desc": "Hannah Grace writes Bible studies, prayer journals and Scripture writing journals for women who love God and are carrying something heavy. See her books.",
         "name": "Hannah Grace", "short": "Hannah", "season": "Faith & healing", "panel": "p-rose", "accent": "#c2577a",
         "emblem": "olive.webp", "ew": 360, "eh": 691,
         "tagline": "For the woman who loves God and is still carrying something heavy.",
@@ -43,6 +45,8 @@ AUTHORS = {
                     "Psalms for the Brokenhearted", "A Bible Study for Women in Grief", "Proverbs for Women", "Walking Through Fire"],
     },
     "maya-chen": {
+        "seo_title": "Maya Chen | Vagus Nerve Exercises for Anxiety",
+        "seo_desc": "Maya Chen writes short, guided vagus nerve and breathing practices for a body stuck on alert, each with clear steps and an honest evidence label.",
         "name": "Maya Chen", "short": "Maya", "season": "Anxiety & nervous system", "panel": "p-mint", "accent": "#2c7d5b",
         "emblem": "tree.webp", "ew": 360, "eh": 361,
         "tagline": "Your body learned to brace. It can learn, gently, to soften.",
@@ -57,6 +61,8 @@ AUTHORS = {
                     "The Nervous System Reset", "Polyvagal Exercises for Beginners", "Somatic Healing for Women", "Heal Your Nervous System"],
     },
     "clara-bennett": {
+        "seo_title": "Clara Bennett | Grief Journal for the Loss of a Mother",
+        "seo_desc": "Clara Bennett writes for daughters missing their mother: guided prompts, letters and keepsake pages, with no deadline to feel better.",
         "name": "Clara Bennett", "short": "Clara", "season": "Grief & remembering Mom", "panel": "p-sand", "accent": "#b4651f",
         "emblem": "forget.webp", "ew": 360, "eh": 345,
         "tagline": "There is no right way to miss your mother. There is yours.",
@@ -71,6 +77,8 @@ AUTHORS = {
                     "Healing After Losing Your Mother", "The Grief Companion"],
     },
     "claire-harmon": {
+        "seo_title": "Claire Harmon | Perimenopause Anxiety & Brain Fog Workbooks",
+        "seo_desc": "Claire Harmon writes perimenopause workbooks, one symptom at a time: anxiety and brain fog, with trackers, short exercises and help for your doctor's visit.",
         "name": "Claire Harmon", "short": "Claire", "season": "Perimenopause", "panel": "p-lilac", "accent": "#7d52c9",
         "emblem": "lavender.webp", "ew": 360, "eh": 429,
         "tagline": "You are not losing your mind. You might be in perimenopause.",
@@ -92,9 +100,8 @@ AUTHORS = {
     "amelia-larkin": {
         "name": "Amelia Larkin", "short": "Amelia", "season": "Stories for girls & grown-ups", "panel": "p-sky", "accent": "#16807f",
         "emblem": "sunflower.webp", "ew": 360, "eh": 360, "portrait_alt": "Illustrated portrait of Amelia Larkin",
-                "seo_title": "Amelia Larkin | Inspiring Stories for Girls with Mother-Daughter Activities",
-        "seo_desc": "Short, full-color stories for girls aged 8 to 10 about everyday brave moments, each one followed by a Together "
-                    "activity for a girl and her mom, grandma or any grown-up she trusts.",
+        "seo_title": "Amelia Larkin | Inspiring Stories for Girls Ages 8 to 10",
+        "seo_desc": "Short, full-color stories for girls aged 8 to 10 about everyday brave moments, each with a Together activity for a girl and a grown-up she trusts.",
         "tagline": "Girls grow brave by practicing, with someone who loves them right beside them.",
         "bio": "Amelia Larkin writes for girls aged 8 to 10 and the women who love them. She knows the moments that feel enormous at that age: the wrong answer in front of the whole class, the friend who suddenly sits with someone else, the little voice that says don't even try.",
         "story": ["She also knows a speech about confidence rarely reaches a girl. So her stories end without a moral. Instead, they hand the book to both of you: a Together page where she leads, you join in, and you both draw, plan, play or practice the words for next time.", "She believes some of the best conversations happen side by side: over a pancake, on a bus seat, at the kitchen table with a pencil. A Together person can be a mom, a grandma, an aunt or a godmother. Any woman who loves her."],
@@ -109,6 +116,69 @@ AUTHORS = {
 NUMBERS = {4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
 ORDER = list(AUTHORS)
 e = html.escape
+
+# Digital products of the Etsy shop (2026-12-13). Only listings that are on sale; each line says only what the product
+# contains. They are separate products, never presented as the book. The shop subdomain is the link to use outside Etsy.
+ETSY_SHOP = "https://everyseasonpages.etsy.com"
+PRODUCTS = {
+    "hard-seasons": {"title": "Loaded Bible Kit for Hard Seasons", "img": "etsy-hard-seasons",
+                     "url": ETSY_SHOP + "/listing/4625965277/loaded-bible-kit-for-hard-seasons",
+                     "dek": "Printable pages to tuck into your Bible for grief, anxiety, weariness, waiting and betrayal: four King James verses in context, a written practice and a guided prayer for each."},
+    "grief-inserts": {"title": "Grief Bible Inserts", "img": "etsy-grief-inserts",
+                      "url": ETSY_SHOP + "/listing/4625996898/grief-bible-inserts-printable-tip-ins",
+                      "dek": "Four King James verses in context, a written practice called The Tear Bottle (Psalm 56:8), a guided prayer and six verse cards to cut out and carry."},
+    "anxiety-inserts": {"title": "Anxiety Bible Inserts", "img": "etsy-anxiety-inserts",
+                        "url": ETSY_SHOP + "/listing/4625997072/anxiety-bible-inserts-printable-tip-ins",
+                        "dek": "Four King James verses in context, a written practice called Hand It Over (1 Peter 5:7), a guided prayer and six verse cards to cut out and carry."},
+    "gospels-90": {"title": "The Gospels in 90 Days", "img": "etsy-gospels-90",
+                   "url": ETSY_SHOP + "/listing/4638494781/bible-reading-plan-undated-bible-reading",
+                   "dek": "An undated reading plan through the four Gospels: one chapter and one psalm a day, with a tracker to color and four bookmarks."},
+    "nervous-system": {"title": "Know Your Nervous System", "img": "etsy-nervous-system",
+                       "url": ETSY_SHOP + "/listing/4627827171/vagus-nerve-exercises-printable-nervous",
+                       "dek": "A four-week printable workbook, about 10 minutes a day, with 12 practice cards, a calm plan and two pocket cards."},
+}
+AUTHOR_PRODUCTS = {"hannah-grace": ["hard-seasons", "gospels-90", "anxiety-inserts", "grief-inserts"], "maya-chen": ["nervous-system"]}
+# entry -> the product closest to its subject. Entries with no real match (Claire, Clara, Amelia) show none.
+ARTICLE_PRODUCT = {
+    "the-wound-you-stopped-naming": "hard-seasons", "the-god-who-heals-at-bitter-water": "hard-seasons",
+    "prayer-journal-prompts-hard-days": "hard-seasons", "prayer-journal-ideas": "anxiety-inserts",
+    "scripture-writing-for-beginners": "gospels-90", "december-scripture-writing-plan": "gospels-90",
+    "scripture-writing-plan-2027": "gospels-90", "bible-study-for-women-beginners": "gospels-90",
+}
+# Entries whose Pinterest image has "See the book on Amazon" drawn on it: the image itself goes to the book.
+# Every other image says "Read the full practice" or similar, so it goes to the start of the practice on the page.
+PIN_TO_AMAZON = {"inspiring-stories-for-girls", "mother-daughter-activities", "confidence-for-girls"}
+NEW_TAB = '<span class="sr"> on Amazon (opens in a new tab)</span>'
+
+
+def amazon(asin):
+    return f"https://www.amazon.com/dp/{asin}"
+
+
+def cover_link(b, cls="book-cover"):
+    """The cover is the first thing a reader taps, so it always goes to the paperback on Amazon."""
+    return (f'<a class="{cls}" href="{amazon(b["links"][0][1])}" rel="noopener" target="_blank"><img src="/img/{b["cover"]}-480.webp" width="480" height="{b["ch"]}" '
+            f'alt="Cover of {e(b["title"])}" loading="lazy">{NEW_TAB}</a>')
+
+
+def ld(*nodes):
+    """JSON-LD script. Escaping "<" keeps any "</script>" in the text from closing the tag."""
+    data = {"@context": "https://schema.org", **nodes[0]} if len(nodes) == 1 else {"@context": "https://schema.org", "@graph": list(nodes)}
+    return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+
+
+def crumbs_ld(*steps):
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": SITE + p} for i, (n, p) in enumerate((("Home", "/"), *steps), 1)]}
+
+
+ORG = {"@type": "Organization", "@id": SITE + "/#organization", "name": "Bloom Editorial", "url": SITE + "/",
+       "logo": SITE + "/img/brand/bloom-logo-horizontal.png"}
+
+
+def home_jsonld():
+    return ld(ORG, {"@type": "WebSite", "@id": SITE + "/#website", "name": "Bloom Editorial", "url": SITE + "/",
+                    "inLanguage": "en-US", "publisher": {"@id": ORG["@id"]}})
 
 
 def nav():
@@ -139,13 +209,13 @@ def foot():
     return f'''<footer class="foot">
   <div class="wrap foot-in">
     <a class="logo" href="/" aria-label="Bloom Editorial, home"><img class="logo-h" src="/img/brand/bloom-logo-horizontal.png" width="2172" height="724" alt="Bloom Editorial"></a>
-    <ul aria-label="Explore"><li><a href="/journal/">Journal</a></li>{links}</ul>
+    <ul aria-label="Explore"><li><a href="/journal/">Journal</a></li><li><a href="/authors.html">All authors</a></li>{links}<li><a href="{ETSY_SHOP}" rel="noopener" target="_blank">Printables on Etsy<span class="sr"> (opens in a new tab)</span></a></li></ul>
     <p class="legal">&copy; <span data-year>2026</span> Bloom Editorial, a <a href="https://liboprint.com">Libo</a> imprint. Our books support, but never replace, medical care. This site counts visits and clicks without cookies or personal data. <a href="/privacy.html">Privacy</a></p>
   </div>
 </footer>'''
 
 
-def page(title, desc, canonical, body, jsonld="", og_image="/img/og-bloom-launch.jpg"):
+def page(title, desc, canonical, body, jsonld="", og_image="/img/og-bloom-launch.jpg", og_type="website"):
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -159,12 +229,13 @@ def page(title, desc, canonical, body, jsonld="", og_image="/img/og-bloom-launch
 <link rel="canonical" href="{SITE}{canonical}">
 <meta name="p:domain_verify" content="83dda4692c602d16284c48a86e32cccb"/>
 <meta name="google-site-verification" content="eRNovpwSJmBu7XOfD_QKKp5ew4jJzAWrQIZtua6B8c0"/>
-<meta property="og:type" content="article">
+<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Bloom Editorial">
 <meta property="og:url" content="{SITE}{canonical}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}{og_image}">{jsonld}
+<meta property="og:image" content="{SITE}{og_image}">
+<meta name="twitter:card" content="summary_large_image">{jsonld}
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="/assets/vendor/phosphor/style.css">
 <link rel="stylesheet" href="/assets/bloom.css">
@@ -221,28 +292,32 @@ def article_jsonld(a, d, dates):
     """Article schema: author name and author page only, no credentials."""
     url = f'{SITE}/journal/{a["slug"]}.html'
     data = {
-        "@context": "https://schema.org",
         "@type": "Article",
+        "image": SITE + (a.get("pin_image") or "/img/og-bloom-launch.jpg"),
         "headline": a.get("seo_title") or a["title"],
         "description": a.get("seo_description") or a["dek"],
         "author": {"@type": "Person", "name": d["name"], "url": f'{SITE}/authors/{a["author"]}.html'},
-        "publisher": {"@type": "Organization", "name": "Bloom Editorial", "url": f"{SITE}/"},
+        "publisher": ORG,
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
     }
     if a["slug"] in dates:
         data["datePublished"], data["dateModified"] = dates[a["slug"]]
-    # Escaping "<" keeps any "</script>" in the text from closing the tag
-    return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+    return ld(data, crumbs_ld(("Journal", "/journal/"), (a["title"], f'/journal/{a["slug"]}.html')))
 
 
 def author_jsonld(k, d):
     """ProfilePage + Person: name, page, the same bio as the page and nothing else (no credentials, no photo claims; R-09)."""
     url = f"{SITE}/authors/{k}.html"
-    data = {"@context": "https://schema.org", "@type": "ProfilePage", "@id": url,
+    data = {"@type": "ProfilePage", "@id": url,
             "mainEntity": {"@type": "Person", "name": d["name"], "url": url, "description": d["bio"],
                            "knowsAbout": d["season"]},
-            "publisher": {"@type": "Organization", "name": "Bloom Editorial", "url": f"{SITE}/"}}
-    return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+            "publisher": ORG}
+    # Books: only what the page shows (title, cover, description, editions). No price, rating or review (R-09).
+    fmts = {"Paperback": "https://schema.org/Paperback", "Hardcover": "https://schema.org/Hardcover", "Kindle": "https://schema.org/EBook"}
+    books = [{"@type": "Book", "@id": f'{url}#{b["cover"]}', "name": b["title"], "url": f'{url}#{b["cover"]}', "description": b["dek"],
+              "image": f'{SITE}/img/{b["cover"]}-480.webp', "inLanguage": "en-US", "author": {"@type": "Person", "name": d["name"], "url": url},
+              "publisher": ORG, "workExample": [{"@type": "Book", "bookFormat": fmts[f], "url": amazon(asin)} for f, asin in b["links"]]} for b in d["books"]]
+    return ld(data, crumbs_ld(("Authors", "/authors.html"), (d["name"], f"/authors/{k}.html")), *books)
 
 
 def live_readers():
@@ -250,10 +325,17 @@ def live_readers():
     return sorted(f.stem for f in (ROOT / "tools" / "forms").glob("*.html"))
 
 
+def title_tag(t, brand=" | Bloom Editorial"):
+    """The brand goes in the <title> only when the whole fits in the 60 characters a result shows."""
+    return t + brand if len(t + brand) <= 60 else t
+
+
 def build_seo_files(arts, dates):
     """sitemap.xml (real, canonical pages only; catalog.html is a redirect) and robots.txt."""
+    import build_readers
+    readers = [s for s in live_readers() if s not in build_readers.BONUS]   # bonus pages are noindex: never in the sitemap
     paths = ["/", "/journal/", *(f'/journal/{a["slug"]}.html' for a in sorted(arts, key=lambda x: x["slug"])),
-             "/authors.html", *(f"/authors/{k}.html" for k in ORDER), "/peek-inside.html", *(f"/readers/{s}/" for s in live_readers()), "/privacy.html"]
+             "/authors.html", *(f"/authors/{k}.html" for k in ORDER), "/peek-inside.html", *(f"/readers/{s}/" for s in readers), "/privacy.html"]
     entries = []
     for path in paths:
         rel = path.strip("/")
@@ -277,7 +359,7 @@ def card(a, big=False):
     d = AUTHORS[a["author"]]
     cls = "jcard jcard-big" if big else "jcard"
     return f'''<a class="{cls} rv" href="/journal/{a["slug"]}.html" data-author="{a["author"]}">
-  <span class="jcard-top {d["panel"]}"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true" loading="lazy"><q>{e(a["pull_quote"])}</q></span>
+  <span class="jcard-top {d["panel"]}"><img src="/img/botanical/{d["emblem"]}" width="{d["ew"]}" height="{d["eh"]}" alt="" aria-hidden="true" loading="lazy"><q>{e(a["pull_quote"])}</q></span>
   <span class="jcard-body"><span class="jcard-meta">{e(d["name"])} &middot; {a["read_minutes"]} min read</span>
   <strong>{e(a["title"])}</strong><span class="jcard-dek">{e(a["dek"])}</span></span>
 </a>'''
@@ -295,8 +377,39 @@ def book_block(b):
         # free printable pages from this book (web only; the book never links to a sign-up form, KDP rule)
         buy += f'<p class="review-ask"><a href="/readers/{b["readers"]}/">Get free printable pages from this book &rarr;</a></p>'
     # id = book slug, so the QR short link /b/<book> can land on this block (author page #<cover slug>)
-    return f'''<div class="side-book" id="{b["cover"]}"><img src="/img/{b["cover"]}-480.webp" width="480" height="{b["ch"]}" alt="Cover of {e(b["title"])}" loading="lazy">
+    return f'''<div class="side-book" id="{b["cover"]}">{cover_link(b)}
   <div><p class="eyebrow">The book</p><h3>{e(b["title"])}</h3><p class="muted">{e(b["dek"])}</p>{buy}</div></div>'''
+
+
+def etsy_box(key):
+    p = PRODUCTS[key]
+    tab = '<span class="sr"> on Etsy (opens in a new tab)</span>'
+    return f'''<div class="side-book etsy-box"><a class="book-cover" href="{p["url"]}" rel="noopener" target="_blank"><img src="/img/etsy/{p["img"]}.webp" width="640" height="480" alt="{e(p["title"])}, printable pages" loading="lazy">{tab}</a>
+  <div><p class="eyebrow">Printable, from our Etsy shop</p><h3>{e(p["title"])}</h3><p class="muted">{e(p["dek"])}</p><p class="formats"><a href="{p["url"]}" rel="noopener" target="_blank">See it on Etsy<span class="sr"> (opens in a new tab)</span></a></p><p class="etsy-note">A digital download to print at home or use in GoodNotes. Sold separately from the books.</p></div></div>'''
+
+
+def shelf():
+    """Every book on sale, cover and title going to Amazon. Closes the pages that list entries or authors."""
+    items = "".join(f'<li>{cover_link(b)}<b>{e(b["title"])}</b><span>{e(d["name"])}</span><a class="textlink" href="{amazon(b["links"][0][1])}" rel="noopener" target="_blank">See it on Amazon<span class="sr">: {e(b["title"])} (opens in a new tab)</span></a></li>'
+                    for d in AUTHORS.values() for b in d["books"])
+    return f'<section class="sec sec-top0"><div class="wrap"><h2 class="h2">Our books</h2><ul class="shelf">{items}</ul></div></section>'
+
+
+def keep_reading(mixed):
+    """slug -> three entries: the next one by the same author and the two least linked by two other authors, so no entry is left out."""
+    seen, out = {x["slug"]: 0 for x in mixed}, {}
+    own = {k: [x for x in mixed if x["author"] == k] for k in ORDER}
+    for a in mixed:
+        mine = own[a["author"]]
+        pick = [mine[(mine.index(a) + 1) % len(mine)]] if len(mine) > 1 else []
+        rest = sorted((x for x in mixed if x["author"] != a["author"]), key=lambda x: seen[x["slug"]])
+        for x in rest:
+            if len(pick) < 3 and x["author"] not in {y["author"] for y in pick}:
+                pick.append(x)
+        for x in pick:
+            seen[x["slug"]] += 1
+        out[a["slug"]] = pick
+    return out
 
 
 # "Peek inside" (link in bio): real lines and full exercises from the published books. No interior pages.
@@ -391,7 +504,7 @@ def peek_section(p):
       {safety}
       <ol>{steps}</ol>
       {outro}
-      <div class="peek-book"><img src="/img/{b["cover"]}-480.webp" width="480" height="{b["ch"]}" alt="Cover of {e(b["title"])}" loading="lazy">
+      <div class="peek-book">{cover_link(b)}
         <div><p class="peek-book-t">There's more where this came from.</p><p class="muted">{e(b["dek"])}</p><p class="peek-buy">{links}</p></div></div>
     </div>
   </div>
@@ -411,9 +524,9 @@ def build_peek():
   <p class="eyebrow peek-eyebrow">{e(AUTHORS["clara-bennett"]["season"])}</p>
   <h2 id="mom-h">You reach for the phone to call her, and then you remember.</h2>
   <p>Clara's first journal is here: <i>Grief Journal for the Loss of a Mother</i>. She also wrote this note for you.</p>
-  <a class="btn btn-sm" href="/authors/clara-bennett.html">See Clara's journal <span aria-hidden="true">&rarr;</span></a> <a class="btn btn-sm" href="/journal/reaching-for-the-phone.html">Read Clara's note <span aria-hidden="true">&rarr;</span></a>
+  <p class="mom-links"><a class="btn btn-sm" href="{amazon(AUTHORS["clara-bennett"]["books"][0]["links"][0][1])}" rel="noopener" target="_blank">See Clara's journal{NEW_TAB}</a> <a class="btn btn-sm btn-soft" href="/journal/reaching-for-the-phone.html">Read Clara's note <span aria-hidden="true">&rarr;</span></a></p>
 </div></div></section>"""
-    (ROOT / "peek-inside.html").write_text(page("Peek inside | Bloom Editorial", "Real words and real exercises from Bloom Editorial's books for anxiety, a faith that feels far, perimenopause and missing your mom. Try one today.", "/peek-inside.html", body), encoding="utf-8")
+    (ROOT / "peek-inside.html").write_text(page("Peek Inside: Free Exercises from Our Books | Bloom Editorial", "Real words and real exercises from Bloom Editorial's books for anxiety, a faith that feels far, perimenopause and missing your mom. Try one today.", "/peek-inside.html", body), encoding="utf-8")
 
 
 def build():
@@ -432,17 +545,29 @@ def build():
     dates = article_dates()
     (ROOT / "journal").mkdir(exist_ok=True)
     # article pages
+    nexts = keep_reading(mixed)
     for a in mixed:
         d = AUTHORS[a["author"]]
-        more = [x for x in mixed if x["slug"] != a["slug"]]
-        more = [x for x in more if x["author"] == a["author"]][:1] + [x for x in more if x["author"] != a["author"]][:2]
+        more = nexts[a["slug"]]
         # side book = the book the entry's practice comes from (its `source` names it), else the author's first book (2026-11-23)
         _src = a.get("source", "").lower()
         _match = [bk for bk in d["books"] if bk["title"].lower().replace("the ", "", 1) in _src]
-        book = book_block(_match[0] if _match else d["books"][0]) if d["books"] else ""
+        _book = (_match or d["books"])[0]
+        book = book_block(_book)
+        _prod = ARTICLE_PRODUCT.get(a["slug"]) or ("nervous-system" if a["author"] == "maya-chen" else "")
+        etsy = etsy_box(_prod) if _prod else ""
         # Optional vertical 2:3 image so the entry can be saved to Pinterest (fields pin_image, pin_alt; 2026-11-21)
-        pin = (f'''<figure class="article-pin wrap"><img src="{a["pin_image"]}" width="1000" height="1500" loading="lazy" alt="{e(a.get("pin_alt", a["title"]))}" data-pin-description="{e(a.get("seo_description") or a["dek"])}"><figcaption>Save this one for later.</figcaption></figure>'''
-               if a.get("pin_image") else "")
+        # The image has a button drawn on it, so the image must be a link that does what the button says; below it, a real
+        # button to the book (2026-12-13: 25 images with a drawn button that went nowhere).
+        pin = ""
+        if a.get("pin_image"):
+            to_amazon = a["slug"] in PIN_TO_AMAZON
+            img_link = (f'href="{amazon(_book["links"][0][1])}" rel="noopener" target="_blank" aria-label="See {e(_book["title"])} on Amazon (opens in a new tab)"'
+                        if to_amazon else 'href="#practice" aria-label="Back to the start of this article"')
+            # Clara's readers are grieving: a quiet text link, no button
+            cls = "textlink" if a["author"] == "clara-bennett" else "btn"
+            pin = f'''<figure class="article-pin wrap"><a class="pin-link" {img_link}><img src="{a["pin_image"]}" width="1000" height="1500" loading="lazy" alt="{e(a.get("pin_alt", a["title"]))}" data-pin-description="{e(a.get("seo_description") or a["dek"])}"></a><figcaption>Save this one for later.</figcaption>
+  <p class="pin-book"><a class="{cls}" href="{amazon(_book["links"][0][1])}" rel="noopener" target="_blank">See the book on Amazon<span class="sr">: {e(_book["title"])} (opens in a new tab)</span></a></p></figure>'''
         body = f'''<article class="article">
   <header class="article-head wrap">
     <p class="crumbs"><a href="/journal/">Journal</a> <span aria-hidden="true">/</span> <a href="/authors/{a["author"]}.html">{e(d["name"])}</a></p>
@@ -452,17 +577,18 @@ def build():
   </header>
   <div class="article-hero {d["panel"]}" style="--accent:{d["accent"]}">
     <p class="banner" aria-label="{e(a["banner"].replace("[", "").replace("]", ""))}"><span aria-hidden="true">{banner(a["banner"])}</span></p>
-    <img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true">
+    <img src="/img/botanical/{d["emblem"]}" width="{d["ew"]}" height="{d["eh"]}" alt="" aria-hidden="true">
   </div>
-  <div class="article-body wrap">{a["body_html"]}</div>
+  <div class="article-body wrap" id="practice">{a["body_html"].replace("<h3>", "<h2>").replace("</h3>", "</h2>")}</div>
   {pin}
   <aside class="article-end wrap">
     <div class="author-box"><img class="avatar" src="/img/authors/{a["author"]}-sq.webp" width="240" height="240" alt="Portrait of {e(d["name"])}" loading="lazy"><div><p class="eyebrow">About the author</p><h3>{e(d["name"])}</h3><p class="muted">{e(d["bio"])}</p><a class="textlink" href="/authors/{a["author"]}.html">More from {e(d["short"])} &rarr;</a></div></div>
     {book}
+    {etsy}
   </aside>
 </article>
 <section class="sec"><div class="wrap"><h2 class="h2">Keep reading</h2><div class="jgrid">{"".join(card(x) for x in more)}</div></div></section>'''
-        (ROOT / "journal" / f'{a["slug"]}.html').write_text(page(f'{a.get("seo_title") or a["title"]} | Bloom Editorial Journal', a.get("seo_description") or a["dek"], f'/journal/{a["slug"]}.html', body, article_jsonld(a, d, dates), a.get("pin_image") or "/img/og-bloom-launch.jpg"), encoding="utf-8")
+        (ROOT / "journal" / f'{a["slug"]}.html').write_text(page(title_tag(a.get("seo_title") or a["title"]), a.get("seo_description") or a["dek"], f'/journal/{a["slug"]}.html', body, article_jsonld(a, d, dates), a.get("pin_image") or "/img/og-bloom-launch.jpg", "article"), encoding="utf-8")
 
     # journal index
     pills = '<button type="button" class="jpill" aria-pressed="true" data-filter="all">All</button>' + "".join(
@@ -474,8 +600,13 @@ def build():
   <p class="lede">Reflections, practices and notes from our authors. Five minutes, a cup of tea, and something to carry into your day.</p>
   <div class="jpills" role="group" aria-label="Filter by author">{pills}</div>
 </div></section>
-<section class="sec sec-top0"><div class="wrap"><div class="jgrid jgrid-index">{card(mixed[0], big=True)}{"".join(card(x) for x in mixed[1:])}</div></div></section>'''
-    (ROOT / "journal" / "index.html").write_text(page("The Bloom Journal | Bloom Editorial", "Short reflections, practices and notes from Bloom Editorial's authors.", "/journal/", body), encoding="utf-8")
+<section class="sec sec-top0"><div class="wrap"><div class="jgrid jgrid-index">{card(mixed[0], big=True)}{"".join(card(x) for x in mixed[1:])}</div></div></section>
+{shelf()}'''
+    index_ld = ld({"@type": "CollectionPage", "@id": f"{SITE}/journal/", "name": "The Bloom Journal", "publisher": ORG,
+                   "mainEntity": {"@type": "ItemList", "itemListElement": [
+                       {"@type": "ListItem", "position": i, "url": f'{SITE}/journal/{x["slug"]}.html', "name": x["title"]} for i, x in enumerate(mixed, 1)]}},
+                  crumbs_ld(("Journal", "/journal/")))
+    (ROOT / "journal" / "index.html").write_text(page("Breathing, Prayer & Perimenopause Reads | Bloom Journal", "Free practices and short reads for women: breathing exercises, prayer journal ideas, Bible study for beginners, perimenopause brain fog and grief.", "/journal/", body, index_ld), encoding="utf-8")
 
     # author pages
     for k, d in AUTHORS.items():
@@ -493,22 +624,25 @@ def build():
                  + '</div></div></section>\n') if d.get("knows") else ""
         journal = (f'<section class="sec"><div class="wrap"><h2 class="h2">From {e(d["short"])}\'s journal</h2><div class="jgrid">{"".join(card(x) for x in mine)}</div></div></section>\n'
                    if mine else "")
+        prints = "".join(etsy_box(x) for x in AUTHOR_PRODUCTS.get(k, []))
+        prints = (f'<section class="sec sec-top0"><div class="wrap"><h2 class="h2">Pages to print at home</h2><div class="etsy-grid">{prints}</div></div></section>\n' if prints else "")
         body = f'''<section class="author-hero wrap">
-  <div class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></div>
+  <div class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}"><span class="badge"><img src="/img/botanical/{d["emblem"]}" width="{d["ew"]}" height="{d["eh"]}" alt="" aria-hidden="true"></span></div>
   <div class="author-intro"><p class="eyebrow">{e(d["season"])}</p><h1>{e(d["name"])}</h1><p class="article-dek">{e(d["tagline"])}</p><p class="muted">{e(d["bio"])}</p>{story}</div>
 </section>
 {knows}{journal}<section class="sec{" sec-top0" if mine else ""}"><div class="wrap author-books">{books if books else empty}
   <div class="planned"><p class="eyebrow">In the works</p><ul>{planned}</ul></div></div></section>
-<section class="sec sec-top0"><div class="wrap"><h2 class="h2">The other authors</h2><div class="others">{others}</div></div></section>'''
+{prints}<section class="sec sec-top0"><div class="wrap"><h2 class="h2">The other authors</h2><div class="others">{others}</div></div></section>'''
         (ROOT / "authors" / f"{k}.html").write_text(page(d.get("seo_title") or f'{d["name"]} | Bloom Editorial', d.get("seo_desc") or d["tagline"],
-                                                         f"/authors/{k}.html", body, author_jsonld(k, d)), encoding="utf-8")
+                                                         f"/authors/{k}.html", body, author_jsonld(k, d), og_type="profile"), encoding="utf-8")
 
     # authors index
-    tiles = "".join(f'<a class="other other-big" href="/authors/{k}.html"><span class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}" loading="lazy"><span class="badge"><img src="/img/botanical/{d["emblem"]}" alt="" aria-hidden="true"></span></span><span><b>{e(d["name"])}</b>{e(d["tagline"])}</span></a>' for k, d in AUTHORS.items())
+    tiles = "".join(f'<a class="other other-big" href="/authors/{k}.html"><span class="author-panel author-photo {d["panel"]}"><img class="portrait" src="/img/authors/{k}.webp" width="800" height="1000" alt="{e(d.get("portrait_alt") or "Portrait of " + d["name"])}" loading="lazy"><span class="badge"><img src="/img/botanical/{d["emblem"]}" width="{d["ew"]}" height="{d["eh"]}" alt="" aria-hidden="true"></span></span><span><b>{e(d["name"])}</b>{e(d["tagline"])}</span></a>' for k, d in AUTHORS.items())
     n = NUMBERS[len(AUTHORS)]
     body = f'''<section class="page-head"><div class="wrap"><p class="eyebrow">Our authors</p><h1>{n} authors, <em>{n.lower()} seasons.</em></h1><p class="lede">Each author writes for one season of life, and only that one.</p></div></section>
-<section class="sec sec-top0"><div class="wrap"><div class="others others-big">{tiles}</div></div></section>'''
-    (ROOT / "authors.html").write_text(page("Our authors | Bloom Editorial", f"Meet the {n.lower()} authors of Bloom Editorial.", "/authors.html", body), encoding="utf-8")
+<section class="sec sec-top0"><div class="wrap"><div class="others others-big">{tiles}</div></div></section>
+{shelf()}'''
+    (ROOT / "authors.html").write_text(page("Our Authors: Faith, Anxiety, Grief and Perimenopause | Bloom", f"Meet the {n.lower()} authors of Bloom Editorial: Bible studies, vagus nerve exercises, perimenopause workbooks, a grief journal and stories for girls.", "/authors.html", body, ld(crumbs_ld(("Authors", "/authors.html")))), encoding="utf-8")
 
     # home: shared nav + journal teaser
     home = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -521,6 +655,16 @@ def build():
 </section>'''
     home = re.sub(r"<!-- NAV:START -->.*?<!-- NAV:END -->", f"<!-- NAV:START -->\n{nav()}\n<!-- NAV:END -->", home, flags=re.S)
     home = re.sub(r"<!-- JOURNAL:START -->.*?<!-- JOURNAL:END -->", f"<!-- JOURNAL:START -->\n{teaser}\n<!-- JOURNAL:END -->", home, flags=re.S)
+    shop = f'''<section class="sec" id="printables" aria-labelledby="printables-h">
+  <div class="wrap">
+    <div class="head-row"><div><h2 class="h2" id="printables-h">Pages to print at home</h2><p class="sub">Printable Bible pages and a nervous system workbook, from our Etsy shop.</p></div>
+    <a class="btn btn-ghost" href="{ETSY_SHOP}" rel="noopener" target="_blank">Visit the Etsy shop<span class="sr"> (opens in a new tab)</span></a></div>
+    <div class="etsy-grid">{"".join(etsy_box(x) for x in ("hard-seasons", "gospels-90", "nervous-system"))}</div>
+  </div>
+</section>'''
+    for mark, block in (("JSONLD", home_jsonld().strip()), ("SHOP", shop), ("FOOT", foot())):
+        assert f"<!-- {mark}:START -->" in home, mark
+        home = re.sub(rf"<!-- {mark}:START -->.*?<!-- {mark}:END -->", lambda m: f"<!-- {mark}:START -->\n{block}\n<!-- {mark}:END -->", home, flags=re.S)
     (ROOT / "index.html").write_text(home, encoding="utf-8")
     build_peek()
     import build_readers

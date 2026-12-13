@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PORT = 8791
+PORT = 0   # 0: the system gives a free port, so another local server is never tested by mistake (2026-12-13)
 fails: list[str] = []
 
 
@@ -41,11 +41,12 @@ def events(page):
 
 def main() -> int:
     srv = serve()
-    base = f"http://127.0.0.1:{PORT}"
+    base = f"http://127.0.0.1:{srv.server_address[1]}"
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context(viewport={"width": 1280, "height": 900})
         ctx.route("**/*amazon.*/**", lambda r: r.abort())          # never reach Amazon from a test
+        ctx.route("**/*etsy.com/**", lambda r: r.abort())          # nor Etsy
         ctx.route("**/cloud.umami.is/**", lambda r: r.abort())
 
         def new_page():
@@ -105,10 +106,31 @@ def main() -> int:
             check(page.evaluate("typeof window.bloomTrack") == "function", "analytics.js loaded")
             link = page.locator("a[href*='amazon.com/dp/']").first
             if link.count():
-                link.scroll_into_view_if_needed(); link.click(force=True); page.wait_for_timeout(400)
+                link.scroll_into_view_if_needed(); link.click(); page.wait_for_timeout(400)
                 c = [e for e in events(page) if e["name"] == "amazon-click"]
                 check(len(c) == 1 and c[0]["data"]["source"] == "direct", "Amazon click recorded with source=direct")
             page.close()
+
+        # 3b) every picture with a drawn button and every cover is a link; the Etsy block is measured on its own (2026-12-13)
+        print("pin image, pin button, covers and Etsy")
+        for path, img_goes in (("/journal/confidence-for-girls.html", "amazon"), ("/journal/daily-vagus-nerve-routine.html", "practice")):
+            page = new_page()
+            page.goto(base + path, wait_until="load")
+            for sel in (".article-pin .pin-link", ".article-pin .pin-book a", ".side-book:not(.etsy-box) .book-cover"):
+                el = page.locator(sel).first
+                el.scroll_into_view_if_needed(); el.click(); page.wait_for_timeout(300)
+            got = [x["data"]["placement"] for x in events(page) if x["name"] == "amazon-click"]
+            want = (["pin-image"] if img_goes == "amazon" else []) + ["pin-button", "book-box"]
+            check(got == want, f"{path}: {got}")
+            check(img_goes == "amazon" or page.evaluate("location.hash") == "#practice", f"{path}: the image does what its drawn button says ({img_goes})")
+            page.close()
+        page = new_page()
+        page.goto(base + "/journal/daily-vagus-nerve-routine.html", wait_until="load")
+        for el in page.locator(".etsy-box a").all():
+            el.scroll_into_view_if_needed(); el.click(); page.wait_for_timeout(300)
+        c = [x["data"] for x in events(page) if x["name"] == "etsy-click"]
+        check(len(c) == 2 and all(x["listing"] == "4627827171" and x["placement"] == "etsy-box" for x in c), f"Etsy clicks recorded with their listing ({c})")
+        page.close()
 
         # 4) a visitor with Do Not Track never loads the provider, even once it is configured
         page = new_page()

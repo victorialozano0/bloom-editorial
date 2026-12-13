@@ -1,4 +1,4 @@
-// Bloom Editorial analytics. Counts page views and clicks to Amazon without cookies, local storage or personal data.
+// Bloom Editorial analytics. Counts page views and clicks to Amazon and Etsy without cookies, local storage or personal data.
 // Provider: Umami Cloud (cookieless). It only loads when umamiId is set; until then the click handler runs
 // and keeps events in window.__bloomEvents, which is what the tests read.
 (function () {
@@ -29,11 +29,15 @@
   }
 
   function isAmazon(href) { return /^https?:\/\/([a-z0-9-]+\.)*(amazon\.[a-z.]+|a\.co|amzn\.to)\//i.test(href); }
+  function isEtsy(href) { return /^https?:\/\/([a-z0-9-]+\.)*etsy\.com(\/|$)/i.test(href); }
 
   function placement(a) {
     if (/create-review/.test(a.href)) return 'review-link';
+    if (a.closest('.etsy-box')) return 'etsy-box';
     if (a.closest('.side-book')) return 'book-box';
+    if (a.closest('.shelf')) return 'shelf';
     if (a.closest('.article-body')) return 'in-text';
+    if (a.closest('.pin-book')) return 'pin-button';
     if (a.closest('.article-pin')) return 'pin-image';
     if (a.closest('.foot')) return 'footer';
     return 'page';
@@ -52,9 +56,9 @@
     return 'direct';
   }
 
-  // Amazon links open in a new tab, so the reader keeps the article and the click event is not cut short.
+  // Amazon and Etsy links open in a new tab, so the reader keeps the article and the click event is not cut short.
   document.querySelectorAll('a[href]').forEach(function (a) {
-    if (isAmazon(a.href) && !a.target) { a.target = '_blank'; a.rel = 'noopener'; }
+    if ((isAmazon(a.href) || isEtsy(a.href)) && !a.target) { a.target = '_blank'; a.rel = 'noopener'; }
   });
 
   function onClick(e) {
@@ -63,6 +67,9 @@
     if (isAmazon(a.href)) {
       var m = /(?:\/dp\/|\/gp\/product\/|asin=)([A-Z0-9]{10})/.exec(a.href);
       track('amazon-click', { asin: m ? m[1] : '', page: location.pathname, placement: placement(a), source: source() });
+    } else if (isEtsy(a.href)) {
+      var l = /\/listing\/(\d+)/.exec(a.href);
+      track('etsy-click', { listing: l ? l[1] : 'shop', page: location.pathname, placement: placement(a), source: source() });
     } else if (a.hostname && a.hostname !== location.hostname && /^https?:$/.test(a.protocol)) {
       track('outbound-click', { host: a.hostname.replace(/^www\./, ''), page: location.pathname });
     }
