@@ -370,7 +370,7 @@ def build_seo_files(arts, dates):
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "\n".join(entries) + "\n</urlset>\n", encoding="utf-8")
     # printable files sent by email after double opt-in stay out of search results
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /readers/*/files/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /readers/*/files/\nDisallow: /free-copy/*/files/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
 
 
 def banner(text):

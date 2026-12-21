@@ -1,0 +1,33 @@
+{
+  "eyebrow": "A gift from {short}",
+  "h1": "A free copy, <em>to write in.</em>",
+  "lede": "We're giving away a limited number of free copies of {the}<i>{book}</i> to women who'd like to use it. Leave your email and we'll send yours as a PDF.",
+  "meta": "A free PDF copy of {the}{book} by {author}, for women who'd like to use it. A limited number of copies.",
+  "list_heading": "What you'll get",
+  "items": [
+    [
+      "The whole journal",
+      "All {pages} pages of the paperback, as a PDF, the same pages in the same order."
+    ],
+    [
+      "Yours to keep",
+      "Print the pages you want, or write on them on a tablet. The copy is yours, whatever you decide about a review."
+    ],
+    [
+      "Two emails, no more",
+      "One with your copy, and one a few weeks later to ask how it's going. You can unsubscribe with one click."
+    ]
+  ],
+  "offer_heading": "About reviews:",
+  "doi_note": "First you'll get a short email asking you to confirm your address. Your copy arrives once you click the link in it.",
+  "closed": "All the free copies for this round have been given away. Thank you to every woman who asked for one. {the_cap}<i>{book}</i> is on Amazon.",
+  "closed_btn": "See it on Amazon",
+  "thanks_h1": "Your free copy is <em>ready.</em>",
+  "thanks_closed_h1": "This round is <em>complete.</em>",
+  "thanks_lede": "Thank you for asking for a copy. Your copy of {the}<i>{book}</i> is below, and the link is in your inbox too.",
+  "thanks_btn": "Download your free copy (PDF)",
+  "review_eyebrow": "Only if you want to",
+  "review_h2": "Once you've written in it for a while",
+  "review_btn": "Leave an honest review on Amazon",
+  "review_note": "Your copy is yours either way."
+}

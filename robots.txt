@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /readers/*/files/
+Disallow: /free-copy/*/files/
 
 Sitemap: https://bloom.liboprint.com/sitemap.xml

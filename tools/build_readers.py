@@ -59,7 +59,7 @@ FORM_SWAPS = [
     ("selectedOption: '{quantity} seleccionado'", "selectedOption: '{quantity} selected'"),
     ("selectedOptions: '{quantity} seleccionados'", "selectedOptions: '{quantity} selected'"),
 ]
-BUTTON = {"SEND MY PAGES": "Send my pages", "SEND MY GIFT": "Send my gift"}  # one of them per form
+BUTTON = {"SEND MY PAGES": "Send my pages", "SEND MY GIFT": "Send my gift", "SEND MY FREE COPY": "Send my free copy"}  # one of them per form
 
 
 def form(slug):
@@ -73,6 +73,8 @@ def form(slug):
             raise SystemExit(f"tools/forms/{slug}.html: Brevo markup changed, swap not found: {old[:60]}")
         s = s.replace(old, new)
     hits = [k for k in BUTTON if k in s]
+    if not hits:  # the form was saved in Brevo with the button already in sentence case
+        hits = [k for k, v in BUTTON.items() if v in s]
     if len(hits) != 1:
         raise SystemExit(f"tools/forms/{slug}.html: button text not found")
     return s.replace(hits[0], BUTTON[hits[0]])
@@ -328,6 +330,86 @@ def bonus_thanks(slug, r):
     (out / "index.html").write_text(html_.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1), encoding="utf-8")
 
 
+# ── Free reader copy from Pinterest (R-26, A338; strategy: "KDP - Amazon KDP/docs/estrategia/arc-lectoras-pinterest.md") ──
+# One page per journal at /free-copy/<slug>/ (noindex, out of the sitemap) and its thanks page after double opt-in.
+# The PDF is built by "KDP - Amazon KDP/scripts/free_copy.py" into free-copy/<slug>/files/. "open": False closes the round
+# (cap of copies reached): the form and the download link go away and the page says so.
+# The offer wording is fixed and identical in the PDF, this page and the e-mails.
+FREE_COPY_OFFER = ("A review is welcome but never required, and it should be honest. "
+                   "If you post one, please mention you received a free copy.")
+FREE_COPY_TEXT = json.loads((ROOT / "tools" / "free_copy.json").read_text(encoding="utf-8"))
+FREE_COPY = {
+    "prayer-journal": {"author": "hannah-grace", "book": "Daily Prayer Journal for Women", "asin": "B0HSBT636V",
+                       "pages": 234, "cap": 50, "open": True},
+    "scripture-journal": {"author": "hannah-grace", "book": "Scripture Journal for Women", "asin": "B0HSFNZ2NM",
+                          "pages": 238, "cap": 50, "open": True},
+}
+
+
+def free_copy_file(slug):
+    files = sorted((ROOT / "free-copy" / slug / "files").glob(f"{slug}-free-copy-*.pdf"))
+    if len(files) > 1:
+        raise SystemExit(f"free-copy/{slug}/files: more than one PDF ({', '.join(f.name for f in files)})")
+    return files[0] if files else None
+
+
+def free_copy_page(slug, r):
+    a = bs.AUTHORS[r["author"]]
+    c = FREE_COPY_TEXT
+    kw = dict(book=e(r["book"]), the=the(r["book"], slug), the_cap=the(r["book"], slug).capitalize(), short=e(a["short"]), author=e(a["name"]), pages=r["pages"], privacy="/privacy.html",
+              amazon=f'https://www.amazon.com/dp/{r["asin"]}')
+    items = "".join(f'<li><b>{fill(t, **kw)}</b><span>{fill(d, **kw)}</span></li>' for t, d in c["items"])
+    form_html = form(f"free-copy/{slug}") if r["open"] else ""
+    if not r["open"]:
+        form_block = f'<div class="readers-form"><p>{fill(c["closed"], **kw)}</p><p><a class="btn" href="{kw["amazon"]}">{c["closed_btn"]}</a></p></div>'
+    elif form_html:
+        form_block = f'''<div class="readers-form">{form_html}
+  <p class="muted small">{fill(c["doi_note"], **kw)}</p></div>'''
+    else:
+        form_block = '<div class="readers-form"><p class="muted">Sign-up opens soon.</p></div>'
+    body = f'''<section class="page-head"><div class="wrap">
+  <p class="eyebrow">{fill(c["eyebrow"], **kw)}</p>
+  <h1 style="text-wrap:balance">{fill(c["h1"], **kw)}</h1>
+  <p class="lede">{fill(c["lede"], **kw)}</p>
+</div></section>
+<section class="sec sec-top0"><div class="wrap readers-grid">
+  <div><h2 class="h2">{c["list_heading"]}</h2><ul class="readers-list">{items}</ul>
+  <p class="free-copy-offer"><b>{c["offer_heading"]}</b> {e(FREE_COPY_OFFER)}</p></div>
+  <div>{form_block}</div>
+</div></section>'''
+    out = ROOT / "free-copy" / slug
+    out.mkdir(parents=True, exist_ok=True)
+    html_ = bs.page(f'{r["book"]}: a free copy | Bloom Editorial', fill(c["meta"], **kw), f"/free-copy/{slug}/", body)
+    (out / "index.html").write_text(html_.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1), encoding="utf-8")
+
+
+def free_copy_thanks(slug, r):
+    a = bs.AUTHORS[r["author"]]
+    c = FREE_COPY_TEXT
+    kw = dict(book=e(r["book"]), the=the(r["book"], slug), the_cap=the(r["book"], slug).capitalize(), short=e(a["short"]))
+    f = free_copy_file(slug) if r["open"] else None
+    btn = f'<p style="margin-top:28px"><a class="btn" href="/free-copy/{slug}/files/{f.name}">{c["thanks_btn"]}</a></p>' if f else ""
+    body = f'''<section class="page-head"><div class="wrap">
+  <p class="eyebrow">{fill(c["eyebrow"], **kw)}</p>
+  <h1 style="text-wrap:balance">{c["thanks_h1"] if f else c["thanks_closed_h1"]}</h1>
+  <p class="lede">{fill(c["thanks_lede"] if f else c["closed"], **kw)}</p>
+  {btn}
+  <aside class="review-card" aria-labelledby="review-card-h">
+    <p class="eyebrow">{c["review_eyebrow"]}</p>
+    <h2 id="review-card-h">{c["review_h2"]}</h2>
+    <p>{e(FREE_COPY_OFFER)}</p>
+    <p><a class="btn" href="https://www.amazon.com/review/create-review?asin={r["asin"]}" rel="noopener" target="_blank">{c["review_btn"]}<span class="sr"> (opens in a new tab)</span></a></p>
+    <p class="review-card-note">{c["review_note"]}</p>
+  </aside>
+  <p class="muted small">Can't find the email? Check your spam or promotions folder. It comes from {e(a["name"])} from Bloom (bloom@liboprint.com).</p>
+  <p><a class="textlink" href="/authors/{r["author"]}.html">More from {e(a["short"])} &rarr;</a></p>
+</div></section>'''
+    out = ROOT / "free-copy" / slug / "thanks"
+    out.mkdir(parents=True, exist_ok=True)
+    html_ = bs.page("Thank you | Bloom Editorial", "Your free copy is ready.", f"/free-copy/{slug}/thanks/", body)
+    (out / "index.html").write_text(html_.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1), encoding="utf-8")
+
+
 def main():
     for slug, r in READERS.items():
         readers_page(slug, r)
@@ -335,6 +417,9 @@ def main():
     for slug, r in BONUS.items():
         bonus_page(slug, r)
         bonus_thanks(slug, r)
+    for slug, r in FREE_COPY.items():
+        free_copy_page(slug, r)
+        free_copy_thanks(slug, r)
     if CONTROLLER:
         privacy_page()
     print(f"reader pages: {', '.join(READERS)}; privacy: {'built' if CONTROLLER else 'waiting for the controller name'}")

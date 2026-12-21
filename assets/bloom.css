@@ -547,6 +547,7 @@ a.jpill { display: inline-block; text-decoration: none; color: var(--ink); }
 .readers-list{list-style:none;padding:0;margin:20px 0;display:grid;gap:0;border-top:1px solid rgba(0,0,0,.1)}
 .readers-list li{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid rgba(0,0,0,.1)}
 .readers-list b{font-weight:600}
+.free-copy-offer{background:#fff;border-left:3px solid var(--rose);border-radius:12px;padding:16px 18px;margin-top:18px}
 .readers-form{background:#fff;border-radius:20px;padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
 /* Brevo embed in the site's look (A87): no grey box or frame, brand type, pill button. !important beats Brevo's inline styles. */
 .readers-form .sib-form{background:transparent!important;padding:0!important;font-family:var(--body)}
