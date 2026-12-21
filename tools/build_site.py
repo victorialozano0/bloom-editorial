@@ -23,8 +23,8 @@ SITE = "https://bloom.liboprint.com"
 
 AUTHORS = {
     "hannah-grace": {
-        "seo_title": "Hannah Grace | Bible Studies and Prayer Journals for Women",
-        "seo_desc": "Hannah Grace writes Bible studies, prayer journals and Scripture writing journals for women who love God and are carrying something heavy. See her books.",
+        "seo_title": "Hannah Grace | Bible Studies, Devotionals and Prayer Journals",
+        "seo_desc": "Hannah Grace writes Bible studies, a daily devotional, prayer journals and Scripture writing journals for women who love God and are carrying something heavy. See her books.",
         "name": "Hannah Grace", "short": "Hannah", "season": "Faith & healing", "panel": "p-rose", "accent": "#c2577a",
         "emblem": "olive.webp", "ew": 360, "eh": 691,
         "tagline": "For the woman who loves God and is still carrying something heavy.",
@@ -40,7 +40,10 @@ AUTHORS = {
                    "links": [("Paperback", "B0HSBT636V"), ("Hardcover", "B0HSM92J5S")], "review": "B0HSBT636V", "readers": "prayer-journal"},
                   {"title": "Scripture Journal for Women", "cover": "scripture-writing-journal-for-women", "ch": 720,
                    "dek": "96 King James passages to copy slowly, with a reflection page for each and a creative practice in every part.",
-                   "links": [("Paperback", "B0HSFNZ2NM"), ("Hardcover", "B0HSKFFKWK")], "review": "B0HSFNZ2NM", "readers": "scripture-journal"}],
+                   "links": [("Paperback", "B0HSFNZ2NM"), ("Hardcover", "B0HSKFFKWK")], "review": "B0HSFNZ2NM", "readers": "scripture-journal"},
+                  {"title": "365-Day Devotional for Women", "cover": "365-day-devotional-for-women", "ch": 742,
+                   "dek": "A King James passage for every day of the year, with its context, a reflection and room for an honest prayer.",
+                   "links": [("Paperback", "B0HVVM476F"), ("Kindle", "B0HVQNRZM9"), ("Hardcover", "B0HVVCRWCN")], "review": "B0HVVM476F"}],
         "planned": ["Anxiety and Faith",
                     "Psalms for the Brokenhearted", "A Bible Study for Women in Grief", "Proverbs for Women", "Walking Through Fire"],
     },
