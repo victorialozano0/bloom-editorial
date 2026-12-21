@@ -112,6 +112,26 @@ AUTHORS = {
         "planned": ["Inspiring Stories for Boys", "Friendship Stories for Girls",
                     "A Mother-Daughter Guided Journal", "Confidence Stories for Tween Girls (ages 10 to 12)"],
     },
+    # Convertirse en padres (ficha aprobada en AP-071, docs/marcas/nora-hollins.md). So Are We LIVE en papel el 2026-12-16
+    # (ASIN B0HWFHB2GV). Sin personas reales: el retrato es una imagen del libro (dos tazas, mes 1), nunca una cara.
+    "nora-hollins": {
+        "name": "Nora Hollins", "short": "Nora", "season": "Becoming parents", "panel": "p-blush", "accent": "#421515",
+        "emblem": "nora-heart.webp", "ew": 360, "eh": 360, "portrait_alt": "Illustrated portrait of Nora Hollins at a kitchen table with two mugs and an open notebook",
+        "seo_title": "Nora Hollins | Pregnancy Journal for Mom and Dad",
+        "seo_desc": "Nora Hollins writes for couples becoming parents: a pregnancy journal Mom and Dad write together, with a date every month and letters to the baby.",
+        "tagline": "A baby is being born. So are we.",
+        "bio": "Nora Hollins writes for two people becoming parents, from the day they find out to the end of that long first year.",
+        "story": ["She knows this season by its small scenes: the list of names on the fridge, the visit nobody knows how to end, the 3 a.m. whisper about whose turn it is. She writes about them plainly, to both of you, and always leaves you somewhere to start.",
+                  "You won't find jargon here, or perfect parents. She takes the big, messy questions and turns them into honest talks the two of you can actually have, starting with one small thing you can do tonight."],
+        "knows": [["Written to both of you", "The same pages, the same amount of room and the same honesty for Mom and Dad. Nobody is the helper."],
+                  ["The parents, not just the baby", "Who you are becoming, how you share the load, family, money and fear: the talks couples tend to put off."],
+                  ["Something decided", "Every Mom and Dad page ends with one line for the other to answer. Every date ends with What we decided, written down so you can look at it again."],
+                  ["Room for joy and worry", "You can be happy and scared in the same hour. Nothing here asks you to fix that. Health questions go to your doctor or midwife."]],
+        "books": [{"title": "So Are We", "cover": "so-are-we", "ch": 720,
+                   "dek": "A Pregnancy Journal for Mom and Dad to Write Together",
+                   "links": [("Paperback", "B0HWFHB2GV")], "review": "B0HWFHB2GV"}],
+        "planned": [],
+    },
 }
 NUMBERS = {4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
 ORDER = list(AUTHORS)
@@ -631,7 +651,7 @@ def build():
   <div class="author-intro"><p class="eyebrow">{e(d["season"])}</p><h1>{e(d["name"])}</h1><p class="article-dek">{e(d["tagline"])}</p><p class="muted">{e(d["bio"])}</p>{story}</div>
 </section>
 {knows}{journal}<section class="sec{" sec-top0" if mine else ""}"><div class="wrap author-books">{books if books else empty}
-  <div class="planned"><p class="eyebrow">In the works</p><ul>{planned}</ul></div></div></section>
+  {f'<div class="planned"><p class="eyebrow">In the works</p><ul>{planned}</ul></div>' if planned else ""}</div></section>
 {prints}<section class="sec sec-top0"><div class="wrap"><h2 class="h2">The other authors</h2><div class="others">{others}</div></div></section>'''
         (ROOT / "authors" / f"{k}.html").write_text(page(d.get("seo_title") or f'{d["name"]} | Bloom Editorial', d.get("seo_desc") or d["tagline"],
                                                          f"/authors/{k}.html", body, author_jsonld(k, d), og_type="profile"), encoding="utf-8")
@@ -642,7 +662,7 @@ def build():
     body = f'''<section class="page-head"><div class="wrap"><p class="eyebrow">Our authors</p><h1>{n} authors, <em>{n.lower()} seasons.</em></h1><p class="lede">Each author writes for one season of life, and only that one.</p></div></section>
 <section class="sec sec-top0"><div class="wrap"><div class="others others-big">{tiles}</div></div></section>
 {shelf()}'''
-    (ROOT / "authors.html").write_text(page("Our Authors: Faith, Anxiety, Grief and Perimenopause | Bloom", f"Meet the {n.lower()} authors of Bloom Editorial: Bible studies, vagus nerve exercises, perimenopause workbooks, a grief journal and stories for girls.", "/authors.html", body, ld(crumbs_ld(("Authors", "/authors.html")))), encoding="utf-8")
+    (ROOT / "authors.html").write_text(page("Our Authors: Faith, Anxiety, Grief and Perimenopause | Bloom", f"Meet the {n.lower()} authors of Bloom Editorial: Bible studies, vagus nerve exercises, perimenopause workbooks, a grief journal, stories for girls and a pregnancy journal for couples.", "/authors.html", body, ld(crumbs_ld(("Authors", "/authors.html")))), encoding="utf-8")
 
     # home: shared nav + journal teaser
     home = (ROOT / "index.html").read_text(encoding="utf-8")

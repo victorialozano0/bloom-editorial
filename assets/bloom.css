@@ -137,6 +137,7 @@ button { font: inherit; color: inherit; }
 .p-sand { background: linear-gradient(150deg, #fff0d6 0%, #fbcf9f 100%); }
 .p-lilac { background: linear-gradient(150deg, #efe8ff 0%, #c9b8f4 100%); }
 .p-sky { background: linear-gradient(150deg, #e0f6f4 0%, #9fdcd6 100%); }
+.p-blush { background: linear-gradient(150deg, #fffaf1 0%, #ffcffc 100%); }
 .season > .btn { margin: 18px 8px 0; justify-content: center; }
 .btn-dark { background: var(--ink); color: #fff; }
 .btn-soft { background: #fff; color: var(--ink); border-color: rgb(31 36 64 / .14); }
@@ -451,6 +452,9 @@ body.inner main { padding-top: 68px; }
 .article-body blockquote.pull { margin: 2em -40px; padding: 26px 0; border-top: 1.5px solid var(--rose); border-bottom: 1.5px solid var(--rose); text-align: center; }
 .article-body blockquote.pull p { margin: 0; font: 700 clamp(1.5rem, 2.8vw, 2rem)/1.2 var(--display); letter-spacing: -.025em; color: var(--rose); }
 @media (max-width: 760px) { .article-body blockquote.pull { margin: 1.6em 0; } }
+.article-body blockquote:not(.pull) { margin: 1.4em 0; padding: 2px 0 2px 20px; border-left: 3px solid var(--accent, var(--rose)); font-style: italic; color: var(--ink); }
+.article-body blockquote:not(.pull) p { margin: 0 0 .4em; }
+.article-body blockquote:not(.pull) p:last-child { margin-bottom: 0; }
 .article-end { max-width: 780px; display: grid; gap: 18px; padding-top: 24px; padding-bottom: 24px; }
 .author-box, .side-book { display: grid; grid-template-columns: 90px 1fr; gap: 22px; align-items: center; padding: 26px; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px rgb(31 36 64 / .06); }
 .author-box img { width: 90px; height: 90px; object-fit: contain; }
