@@ -4,14 +4,14 @@
 # Format: <path> <destination> (a third column such as 302 is ignored).
 #
 # Stable book links printed as QR codes and links on each book's closing page (2026-11-23).
-# Each lands on the book's block on its author page (formats, review link, printable pages).
+# Each lands on the book's reader page (/readers/<book>/: free pages + signup form; the review ask is on the thank-you page). Changed 2026-12-21 at the user's request; grief-journal and devotional keep the author page until they have a reader page.
 # Change the destination here at any time and rebuild: the printed QR never changes.
-/b/healing-bible-study      /authors/hannah-grace.html?utm_source=book&utm_medium=qr&utm_campaign=healing-bible-study#healing-bible-study-for-women      302
-/b/prayer-journal           /authors/hannah-grace.html?utm_source=book&utm_medium=qr&utm_campaign=prayer-journal#prayer-journal-for-women           302
-/b/scripture-journal        /authors/hannah-grace.html?utm_source=book&utm_medium=qr&utm_campaign=scripture-journal#scripture-writing-journal-for-women        302
-/b/vagus-nerve              /authors/maya-chen.html?utm_source=book&utm_medium=qr&utm_campaign=vagus-nerve#vagus-nerve-exercises-for-anxiety                 302
-/b/perimenopause-anxiety    /authors/claire-harmon.html?utm_source=book&utm_medium=qr&utm_campaign=perimenopause-anxiety#perimenopause-anxiety-workbook   302
-/b/brain-fog                /authors/claire-harmon.html?utm_source=book&utm_medium=qr&utm_campaign=brain-fog#perimenopause-brain-fog-book               302
+/b/healing-bible-study    /readers/healing-bible-study/?utm_source=book&utm_medium=qr&utm_campaign=healing-bible-study
+/b/prayer-journal    /readers/prayer-journal/?utm_source=book&utm_medium=qr&utm_campaign=prayer-journal
+/b/scripture-journal    /readers/scripture-journal/?utm_source=book&utm_medium=qr&utm_campaign=scripture-journal
+/b/vagus-nerve    /readers/vagus-nerve/?utm_source=book&utm_medium=qr&utm_campaign=vagus-nerve
+/b/perimenopause-anxiety    /readers/perimenopause-anxiety/?utm_source=book&utm_medium=qr&utm_campaign=perimenopause-anxiety
+/b/brain-fog    /readers/brain-fog/?utm_source=book&utm_medium=qr&utm_campaign=brain-fog
 /b/grief-journal           /authors/clara-bennett.html?utm_source=book&utm_medium=qr&utm_campaign=grief-journal          302
 /b/devotional              /authors/hannah-grace.html?utm_source=book&utm_medium=qr&utm_campaign=devotional      302
 
