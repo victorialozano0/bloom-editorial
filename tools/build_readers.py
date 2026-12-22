@@ -39,7 +39,7 @@ def fill(s, **kw):
 
 def the(title, slug=""):
     """'the ' before a book title in running text ('pages from the Daily Prayer Journal'), except titles that don't take it."""
-    return "" if title.startswith("The ") or slug == "vagus-nerve" else "the "
+    return "" if title.startswith("The ") or slug in ("vagus-nerve", "so-are-we") else "the "
 
 
 # Brevo's embed comes in its own look (Helvetica, grey box, "EMAIL" placeholder, Spanish locale and messages).
@@ -343,7 +343,14 @@ FREE_COPY = {
                        "pages": 234, "cap": 50, "open": True},
     "scripture-journal": {"author": "hannah-grace", "book": "Scripture Journal for Women", "asin": "B0HSFNZ2NM",
                           "pages": 238, "cap": 50, "open": True},
+    "so-are-we": {"author": "nora-hollins", "book": "So Are We", "asin": "B0HWFHB2GV",
+                  "pages": 160, "cap": 50, "open": True},  # AP-139 (2026-12-22): for couples, own lines in free_copy.json "books"
 }
+
+
+def free_copy_text(slug):
+    """Shared page copy, with the book's own lines on top (So Are We speaks to couples, not to women)."""
+    return {**FREE_COPY_TEXT, **FREE_COPY_TEXT.get("books", {}).get(slug, {})}
 
 
 def free_copy_file(slug):
@@ -355,7 +362,7 @@ def free_copy_file(slug):
 
 def free_copy_page(slug, r):
     a = bs.AUTHORS[r["author"]]
-    c = FREE_COPY_TEXT
+    c = free_copy_text(slug)
     kw = dict(book=e(r["book"]), the=the(r["book"], slug), the_cap=the(r["book"], slug).capitalize(), short=e(a["short"]), author=e(a["name"]), pages=r["pages"], privacy="/privacy.html",
               amazon=f'https://www.amazon.com/dp/{r["asin"]}')
     items = "".join(f'<li><b>{fill(t, **kw)}</b><span>{fill(d, **kw)}</span></li>' for t, d in c["items"])
@@ -385,7 +392,7 @@ def free_copy_page(slug, r):
 
 def free_copy_thanks(slug, r):
     a = bs.AUTHORS[r["author"]]
-    c = FREE_COPY_TEXT
+    c = free_copy_text(slug)
     kw = dict(book=e(r["book"]), the=the(r["book"], slug), the_cap=the(r["book"], slug).capitalize(), short=e(a["short"]))
     f = free_copy_file(slug) if r["open"] else None
     btn = f'<p style="margin-top:28px"><a class="btn" href="/free-copy/{slug}/files/{f.name}">{c["thanks_btn"]}</a></p>' if f else ""

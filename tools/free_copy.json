@@ -29,5 +29,13 @@
   "review_eyebrow": "Only if you want to",
   "review_h2": "Once you've written in it for a while",
   "review_btn": "Leave an honest review on Amazon",
-  "review_note": "Your copy is yours either way."
+  "review_note": "Your copy is yours either way.",
+  "books": {
+    "so-are-we": {
+      "h1": "A free copy, <em>to write in together.</em>",
+      "lede": "We're giving away free copies of <i>{book}</i> to expecting couples who'd like to write in it together. Leave your email and we'll send yours as a PDF.",
+      "meta": "A free PDF copy of {book} by {author}, a pregnancy journal for couples to write together.",
+      "closed": "All the free copies for this round have been given away. Thank you to everyone who asked for one. <i>{book}</i> is on Amazon."
+    }
+  }
 }
