@@ -360,6 +360,20 @@ def free_copy_file(slug):
     return files[0] if files else None
 
 
+def free_copy_photo(slug, r):
+    """Hands-and-book photo of the current cover (2026-12-22, user's request): required for every free-copy page.
+    Files: img/free-copy/<slug>-ugc-480.webp and -960.webp, made from an approved art-bank image (R-45).
+    Illustrative only: no face, no testimonial, never presented as a reader's photo."""
+    base = ROOT / "img" / "free-copy"
+    missing = [n for n in (f"{slug}-ugc-480.webp", f"{slug}-ugc-960.webp") if not (base / n).exists()]
+    if missing:
+        raise SystemExit(f"free-copy/{slug}: missing hands-and-book photo {', '.join(missing)} in img/free-copy/")
+    return (f'<figure class="free-copy-photo"><img src="/img/free-copy/{slug}-ugc-960.webp" '
+            f'srcset="/img/free-copy/{slug}-ugc-480.webp 480w, /img/free-copy/{slug}-ugc-960.webp 960w" '
+            f'sizes="(max-width: 860px) 90vw, 420px" alt="Hands holding a printed copy of {e(r["book"])}" '
+            f'width="960" height="1440" loading="eager"></figure>')
+
+
 def free_copy_page(slug, r):
     a = bs.AUTHORS[r["author"]]
     c = free_copy_text(slug)
@@ -374,14 +388,15 @@ def free_copy_page(slug, r):
   <p class="muted small">{fill(c["doi_note"], **kw)}</p></div>'''
     else:
         form_block = '<div class="readers-form"><p class="muted">Sign-up opens soon.</p></div>'
-    body = f'''<section class="page-head"><div class="wrap">
+    body = f'''<section class="page-head free-copy-head"><div class="wrap">
   <p class="eyebrow">{fill(c["eyebrow"], **kw)}</p>
   <h1 style="text-wrap:balance">{fill(c["h1"], **kw)}</h1>
   <p class="lede">{fill(c["lede"], **kw)}</p>
 </div></section>
 <section class="sec sec-top0"><div class="wrap readers-grid">
   <div><h2 class="h2">{c["list_heading"]}</h2><ul class="readers-list">{items}</ul>
-  <p class="free-copy-offer"><b>{c["offer_heading"]}</b> {e(FREE_COPY_OFFER)}</p></div>
+  <p class="free-copy-offer"><b>{c["offer_heading"]}</b> {e(FREE_COPY_OFFER)}</p>
+  {free_copy_photo(slug, r)}</div>
   <div>{form_block}</div>
 </div></section>'''
     out = ROOT / "free-copy" / slug
