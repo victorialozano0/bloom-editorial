@@ -132,7 +132,7 @@ AUTHORS = {
                   ["Room for joy and worry", "You can be happy and scared in the same hour. Nothing here asks you to fix that. Health questions go to your doctor or midwife."]],
         "books": [{"title": "So Are We", "cover": "so-are-we", "ch": 720,
                    "dek": "A Pregnancy Journal for Mom and Dad to Write Together",
-                   "links": [("Paperback", "B0HWFHB2GV")], "review": "B0HWFHB2GV"}],
+                   "links": [("Paperback", "B0HWFHB2GV"), ("Hardcover", "B0HXJ13WB1")], "review": "B0HWFHB2GV"}],
         "planned": [],
     },
 }
